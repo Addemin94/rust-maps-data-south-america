@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261218T1200Z",
+   "built": "2026-12-18T12:45:53Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "guyana.1m.hxb",
+      "sha256": "efdca49626d098d60f6bea49fbb74e9f988750b31fec6979c21480fd09f76de0",
+      "size": 3927730
+     },
+     {
+      "name": "guyana.route",
+      "sha256": "281a5bf9afd7569006545235d8dbde8b728fdce5baaff72e63dde29f2ee2e656",
+      "size": 595424
+     },
+     {
+      "name": "guyana.areas",
+      "sha256": "307d24257fe379e7302fca460871851051bebf3d4e363c3559721eedbace7cb4",
+      "size": 24675
+     },
+     {
+      "name": "guyana.search",
+      "sha256": "beace3d2ea755ec1cd641abd8e154dd753c5a022a7a55c4a7c7c1227fc95ace2",
+      "size": 678768
+     },
+     {
+      "name": "guyana.coverage.geojson",
+      "sha256": "3a0a6a9c8c0fe66af70fb8ca25875518cdb00230db1f9b2d7f8343feb3c95d43",
+      "size": 15413
+     }
+    ],
+    "name": "guyana.tar.zst",
+    "sha256": "45060db99827e9b1a8dc5fab28f4385a6d260b91ce018e734017c8ef48a9e32b",
+    "size": 4708662
+   },
+   "epoch": "76ea3bcc48e0ada7",
+   "epoch_started": "2026-12-18T12:45:53Z",
+   "files": {
+    "areas": {
+     "name": "guyana.areas",
+     "sha256": "307d24257fe379e7302fca460871851051bebf3d4e363c3559721eedbace7cb4",
+     "size": 24675
+    },
+    "hxb": {
+     "name": "guyana.1m.hxb",
+     "sha256": "efdca49626d098d60f6bea49fbb74e9f988750b31fec6979c21480fd09f76de0",
+     "size": 3927730
+    },
+    "route": {
+     "name": "guyana.route",
+     "sha256": "281a5bf9afd7569006545235d8dbde8b728fdce5baaff72e63dde29f2ee2e656",
+     "size": 595424
+    },
+    "search": {
+     "name": "guyana.search",
+     "sha256": "beace3d2ea755ec1cd641abd8e154dd753c5a022a7a55c4a7c7c1227fc95ace2",
+     "size": 678768
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "guyana",
+   "release": "data-2026-12-18-r50292364047",
+   "sequenceNumber": 125045,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-18T12:00:00Z"
+  }
+ ],
+ "day": "20261218",
+ "epoch": "76ea3bcc48e0ada7",
+ "region": "guyana",
+ "schema": 1
+}
