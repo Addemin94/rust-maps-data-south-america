@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261218T1200Z",
+   "built": "2026-12-18T12:23:38Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "argentina.1m.hxb",
+      "sha256": "0e99d731885d9193565bf168651c7cb345160724b5bb9c6370511779802672e3",
+      "size": 139827459
+     },
+     {
+      "name": "argentina.route",
+      "sha256": "ed802ead5a7a4f9c0225d39ff771a602de8791c933251344be8762352a68a7ef",
+      "size": 69277480
+     },
+     {
+      "name": "argentina.areas",
+      "sha256": "d9928796805ba92b3f8ad44c58aa2b724ff361368e58a59f18e46d94ca74fb46",
+      "size": 933096
+     },
+     {
+      "name": "argentina.search",
+      "sha256": "d2775d08390045adca5ca874885373d357db05bee101345195e5a71adf5e07de",
+      "size": 70272542
+     },
+     {
+      "name": "argentina.coverage.geojson",
+      "sha256": "cdbf400c44f0603be2bdfe87382e0fe5ed616abbdaafe3d1d8812d7a0cad3dd9",
+      "size": 18287
+     }
+    ],
+    "name": "argentina.tar.zst",
+    "sha256": "7e231924a75d058a2151e873056ee160ba7cc9a7c341625080479fb6c84cae48",
+    "size": 221530510
+   },
+   "epoch": "15c65e2c729bfa74",
+   "epoch_started": "2026-12-18T12:23:38Z",
+   "files": {
+    "areas": {
+     "name": "argentina.areas",
+     "sha256": "d9928796805ba92b3f8ad44c58aa2b724ff361368e58a59f18e46d94ca74fb46",
+     "size": 933096
+    },
+    "hxb": {
+     "name": "argentina.1m.hxb",
+     "sha256": "0e99d731885d9193565bf168651c7cb345160724b5bb9c6370511779802672e3",
+     "size": 139827459
+    },
+    "route": {
+     "name": "argentina.route",
+     "sha256": "ed802ead5a7a4f9c0225d39ff771a602de8791c933251344be8762352a68a7ef",
+     "size": 69277480
+    },
+    "search": {
+     "name": "argentina.search",
+     "sha256": "d2775d08390045adca5ca874885373d357db05bee101345195e5a71adf5e07de",
+     "size": 70272542
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "argentina",
+   "release": "data-2026-12-18-r50292364047",
+   "sequenceNumber": 125045,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-18T12:00:00Z"
+  }
+ ],
+ "day": "20261218",
+ "epoch": "15c65e2c729bfa74",
+ "region": "argentina",
+ "schema": 1
+}
