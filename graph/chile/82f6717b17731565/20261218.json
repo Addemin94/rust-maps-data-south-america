@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261218T1200Z",
+   "built": "2026-12-18T12:29:20Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "chile.1m.hxb",
+      "sha256": "3da9225a0974d06507f88555935e61b045c67457a5cd8af84d229d2e69f52b5f",
+      "size": 81272925
+     },
+     {
+      "name": "chile.route",
+      "sha256": "5878fe37025d0aef4e121f24784cf3393a3bbd2a52e89427b532ec43726055b4",
+      "size": 31963200
+     },
+     {
+      "name": "chile.areas",
+      "sha256": "762ae88b8ad8322bc1bc00837100eb4f1a6750e37978a8e0a0d15e916a445aac",
+      "size": 81277
+     },
+     {
+      "name": "chile.search",
+      "sha256": "49646b17d2575489b8770940f6d52f94c6b758b6e288cf81eb5db198b474b80a",
+      "size": 32170466
+     },
+     {
+      "name": "chile.coverage.geojson",
+      "sha256": "cdcb36dec1744bb79b96e5154dc54b454f6263acced970cadacef4c3533b0df5",
+      "size": 5641
+     }
+    ],
+    "name": "chile.tar.zst",
+    "sha256": "7f8622065f8aa3f0e31e1b1b95c60f6fe7644d396fc1447369621f16b357c246",
+    "size": 118355525
+   },
+   "epoch": "82f6717b17731565",
+   "epoch_started": "2026-12-18T12:29:20Z",
+   "files": {
+    "areas": {
+     "name": "chile.areas",
+     "sha256": "762ae88b8ad8322bc1bc00837100eb4f1a6750e37978a8e0a0d15e916a445aac",
+     "size": 81277
+    },
+    "hxb": {
+     "name": "chile.1m.hxb",
+     "sha256": "3da9225a0974d06507f88555935e61b045c67457a5cd8af84d229d2e69f52b5f",
+     "size": 81272925
+    },
+    "route": {
+     "name": "chile.route",
+     "sha256": "5878fe37025d0aef4e121f24784cf3393a3bbd2a52e89427b532ec43726055b4",
+     "size": 31963200
+    },
+    "search": {
+     "name": "chile.search",
+     "sha256": "49646b17d2575489b8770940f6d52f94c6b758b6e288cf81eb5db198b474b80a",
+     "size": 32170466
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "chile",
+   "release": "data-2026-12-18-r50292364047",
+   "sequenceNumber": 125045,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-18T12:00:00Z"
+  }
+ ],
+ "day": "20261218",
+ "epoch": "82f6717b17731565",
+ "region": "chile",
+ "schema": 1
+}
