@@ -67,6 +67,79 @@
    "sequenceNumber": 125045,
    "stream": "https://planet.openstreetmap.org/replication/hour",
    "timestamp": "2026-12-18T12:00:00Z"
+  },
+  {
+   "build": "20261218T1400Z",
+   "built": "2026-12-18T14:47:05Z",
+   "epoch": "121e9d9f064dff49",
+   "epoch_started": "2026-12-18T12:13:39Z",
+   "files": {
+    "areas": {
+     "name": "colombia.areas",
+     "sha256": "8be3f8d253d2627c0c54a1e40a975fa0ffb4aa879f3aed2941f2314722096648",
+     "size": 471016
+    },
+    "hxb": {
+     "name": "colombia.1m.hxb",
+     "sha256": "1af5a07ba27bd7d8f8c36b3feffe105533ce8c505c23e3dbcda79d8cda7da7be",
+     "size": 100088475
+    },
+    "route": {
+     "name": "colombia.route",
+     "sha256": "1ffb58eb5c918b4eb23c06f42dcb549d4619647f69cb04231f5e6bb1c6944a1c",
+     "size": 43194344
+    },
+    "search": {
+     "name": "colombia.search",
+     "sha256": "27b6dd5b1bc940ab4ad2825afaa0f8a66aa6e066aca2885deebc72fc8a48c5fd",
+     "size": 29030756
+    }
+   },
+   "full": false,
+   "level": 0,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "d94ecd30f693423e62876838d0a8dcb46e9c845439e3328ccbc86b6107055197",
+      "from": "20261218T1200Z",
+      "name": "colombia.20261218T1400Z.areas.from-d94ecd30f693.patch",
+      "sha256": "edbce1f7c529e4c69afc36617fa70f01517587171cfa808db99cf797e7deebc8",
+      "size": 166
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "272359be1bc960d4185498b6e0303d146d804ef9a8c6cca7746275e8aa7f8ff3",
+      "from": "20261218T1200Z",
+      "name": "colombia.20261218T1400Z.1m.from-272359be1bc9.patch",
+      "sha256": "7040dfc6cfb662931ca8e03dd22d6b983af0aeb1c76c8fa3d2f4e28ed5383881",
+      "size": 679825
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "505bd43e108674b9d86f6afc43e7095e842fb3040eff4538df88334929e1c463",
+      "from": "20261218T1200Z",
+      "name": "colombia.20261218T1400Z.route.from-505bd43e1086.patch",
+      "sha256": "40fcda8e4fe30f11eeafc299e935d6c6f31e5ac41227cf66a8a3f0201aef9611",
+      "size": 52118
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "b2c1eed5a31c88fcfab1d0b37d8d6a756b1dca83817cebbdd0e8751cd1df2adb",
+      "from": "20261218T1200Z",
+      "name": "colombia.20261218T1400Z.search.from-b2c1eed5a31c.patch",
+      "sha256": "252c4347ad36b0fd3d254b17922f31261c3c653a236f6880d4203007ccf60ec9",
+      "size": 2200
+     }
+    ]
+   },
+   "region": "colombia",
+   "release": "patches-2026-12-18",
+   "sequenceNumber": 125047,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-18T14:00:00Z"
   }
  ],
  "day": "20261218",
