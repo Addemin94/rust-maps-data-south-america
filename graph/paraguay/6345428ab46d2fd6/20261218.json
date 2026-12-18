@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261218T1200Z",
+   "built": "2026-12-18T12:44:08Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "paraguay.1m.hxb",
+      "sha256": "679d5fb5ac26eb078f0cc8afb72d3ea8a752bc7e4d43aa4cffbd6a79d5491447",
+      "size": 32742100
+     },
+     {
+      "name": "paraguay.route",
+      "sha256": "fed3f3e028a8306676f84a682e2ff276b42dae61be87656bd1e3a8a5fbed4632",
+      "size": 8673560
+     },
+     {
+      "name": "paraguay.areas",
+      "sha256": "7361befe293dfabe9c2f14f81ea762f385efff525520e43c664a8482312d0e07",
+      "size": 72077
+     },
+     {
+      "name": "paraguay.search",
+      "sha256": "6a1b545eafc8630b3ce09c6350edafdbd7a1d8061d25343d01379ae2c0ee0d0a",
+      "size": 4290035
+     },
+     {
+      "name": "paraguay.coverage.geojson",
+      "sha256": "d2e11ff925cad89e6bafefb2862a656968aacfb64990b4e2a63b8892bd5d80c5",
+      "size": 16673
+     }
+    ],
+    "name": "paraguay.tar.zst",
+    "sha256": "dd1bed0cccf4e7d82a9e2e5da786db88720fb5f55a523c73d08f1ddbe22914e2",
+    "size": 40933665
+   },
+   "epoch": "6345428ab46d2fd6",
+   "epoch_started": "2026-12-18T12:44:08Z",
+   "files": {
+    "areas": {
+     "name": "paraguay.areas",
+     "sha256": "7361befe293dfabe9c2f14f81ea762f385efff525520e43c664a8482312d0e07",
+     "size": 72077
+    },
+    "hxb": {
+     "name": "paraguay.1m.hxb",
+     "sha256": "679d5fb5ac26eb078f0cc8afb72d3ea8a752bc7e4d43aa4cffbd6a79d5491447",
+     "size": 32742100
+    },
+    "route": {
+     "name": "paraguay.route",
+     "sha256": "fed3f3e028a8306676f84a682e2ff276b42dae61be87656bd1e3a8a5fbed4632",
+     "size": 8673560
+    },
+    "search": {
+     "name": "paraguay.search",
+     "sha256": "6a1b545eafc8630b3ce09c6350edafdbd7a1d8061d25343d01379ae2c0ee0d0a",
+     "size": 4290035
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "paraguay",
+   "release": "data-2026-12-18-r50292364047",
+   "sequenceNumber": 125045,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-18T12:00:00Z"
+  }
+ ],
+ "day": "20261218",
+ "epoch": "6345428ab46d2fd6",
+ "region": "paraguay",
+ "schema": 1
+}
