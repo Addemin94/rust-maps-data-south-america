@@ -67,6 +67,79 @@
    "sequenceNumber": 125045,
    "stream": "https://planet.openstreetmap.org/replication/hour",
    "timestamp": "2026-12-18T12:00:00Z"
+  },
+  {
+   "build": "20261218T1400Z",
+   "built": "2026-12-18T14:49:24Z",
+   "epoch": "a936021489e8598a",
+   "epoch_started": "2026-12-18T12:15:34Z",
+   "files": {
+    "areas": {
+     "name": "ecuador.areas",
+     "sha256": "31a80ae35e5266a9d53dfdf52250ba14e44eb0964dd9e7a635e0fa916d852198",
+     "size": 108216
+    },
+    "hxb": {
+     "name": "ecuador.1m.hxb",
+     "sha256": "8863383ae90b1fee139a1a682f53b64ab73a338ce4f47c8e5674e54042dd67f2",
+     "size": 34088691
+    },
+    "route": {
+     "name": "ecuador.route",
+     "sha256": "76a17ef368731690c0f23145cac32ae66687ce692d341da1c50439a5e6bcc580",
+     "size": 16309248
+    },
+    "search": {
+     "name": "ecuador.search",
+     "sha256": "bde340fb627f832b8409ad8f73d4aadf6cd08989fdaa1cebb956cebb33422abd",
+     "size": 14341294
+    }
+   },
+   "full": false,
+   "level": 0,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "977c28ee2764c846810a30b71fb0a5b7d48d49cce52d75214962569584d75b3b",
+      "from": "20261218T1200Z",
+      "name": "ecuador.20261218T1400Z.areas.from-977c28ee2764.patch",
+      "sha256": "5624d4d3c38452aef422a843a66eabc2cb0928511b2602215c3b70bebe38dd6e",
+      "size": 127
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "2fbf480da95e43b3abae7de9098fe1ac151cadfa358cc5d1f70d0efdf7895ea8",
+      "from": "20261218T1200Z",
+      "name": "ecuador.20261218T1400Z.1m.from-2fbf480da95e.patch",
+      "sha256": "39182714eedcb7effec3fa5f131c1eeed04f1ab151daf7634d6f3450b0d6aed1",
+      "size": 66766
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "1278ca71bbf71bb2138751142a24dd165f4bac575137ec1ab6304c8b7c4896a8",
+      "from": "20261218T1200Z",
+      "name": "ecuador.20261218T1400Z.route.from-1278ca71bbf7.patch",
+      "sha256": "15192999c07a7a71a7de5543fca045b811852645c475576a6ab2b86b6043d9d4",
+      "size": 13124
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "28085c74477e3a2abc7c21faa9e73306dcb9360bab2caba9a32a9f986f3b4117",
+      "from": "20261218T1200Z",
+      "name": "ecuador.20261218T1400Z.search.from-28085c74477e.patch",
+      "sha256": "28e73c29a880edb3fcd933c5e7e0ef9404addd3e0398aa29e603bdb9704a4d2d",
+      "size": 771
+     }
+    ]
+   },
+   "region": "ecuador",
+   "release": "patches-2026-12-18",
+   "sequenceNumber": 125047,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-18T14:00:00Z"
   }
  ],
  "day": "20261218",
