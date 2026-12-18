@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261218T1200Z",
+   "built": "2026-12-18T12:15:34Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "ecuador.1m.hxb",
+      "sha256": "2fbf480da95e43b3abae7de9098fe1ac151cadfa358cc5d1f70d0efdf7895ea8",
+      "size": 34088357
+     },
+     {
+      "name": "ecuador.route",
+      "sha256": "1278ca71bbf71bb2138751142a24dd165f4bac575137ec1ab6304c8b7c4896a8",
+      "size": 16243392
+     },
+     {
+      "name": "ecuador.areas",
+      "sha256": "977c28ee2764c846810a30b71fb0a5b7d48d49cce52d75214962569584d75b3b",
+      "size": 108216
+     },
+     {
+      "name": "ecuador.search",
+      "sha256": "28085c74477e3a2abc7c21faa9e73306dcb9360bab2caba9a32a9f986f3b4117",
+      "size": 14341263
+     },
+     {
+      "name": "ecuador.coverage.geojson",
+      "sha256": "7e5566e9fc643e42d8bbb69f556fe477cc32f6f5059ca535091042d954178b83",
+      "size": 49161
+     }
+    ],
+    "name": "ecuador.tar.zst",
+    "sha256": "09ae6cf0f21e5621021a838e21323a45be712724c5ba1f184e58a7d539dd170d",
+    "size": 51056599
+   },
+   "epoch": "a936021489e8598a",
+   "epoch_started": "2026-12-18T12:15:34Z",
+   "files": {
+    "areas": {
+     "name": "ecuador.areas",
+     "sha256": "977c28ee2764c846810a30b71fb0a5b7d48d49cce52d75214962569584d75b3b",
+     "size": 108216
+    },
+    "hxb": {
+     "name": "ecuador.1m.hxb",
+     "sha256": "2fbf480da95e43b3abae7de9098fe1ac151cadfa358cc5d1f70d0efdf7895ea8",
+     "size": 34088357
+    },
+    "route": {
+     "name": "ecuador.route",
+     "sha256": "1278ca71bbf71bb2138751142a24dd165f4bac575137ec1ab6304c8b7c4896a8",
+     "size": 16243392
+    },
+    "search": {
+     "name": "ecuador.search",
+     "sha256": "28085c74477e3a2abc7c21faa9e73306dcb9360bab2caba9a32a9f986f3b4117",
+     "size": 14341263
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "ecuador",
+   "release": "data-2026-12-18-r50292364047",
+   "sequenceNumber": 125045,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-18T12:00:00Z"
+  }
+ ],
+ "day": "20261218",
+ "epoch": "a936021489e8598a",
+ "region": "ecuador",
+ "schema": 1
+}
