@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261218T1200Z",
+   "built": "2026-12-18T12:15:11Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "bolivia.1m.hxb",
+      "sha256": "f255376e023215cbda671f5873a5235541a1f24688371de657e28bbbcc55c3df",
+      "size": 46713503
+     },
+     {
+      "name": "bolivia.route",
+      "sha256": "b76c55cf67e2e5a3cfd52bcab1afb4c101965826208dc4d91737976296176a87",
+      "size": 20008264
+     },
+     {
+      "name": "bolivia.areas",
+      "sha256": "7af783f21369fea02db9322d1c3cf8bbc76a8c378a1ffa2f2cd2995df095b3ec",
+      "size": 57735
+     },
+     {
+      "name": "bolivia.search",
+      "sha256": "9db7a29911ccd349cea6c515fa5c7f996495e5af824d67ce2cf69b60ba06ba19",
+      "size": 9082002
+     },
+     {
+      "name": "bolivia.coverage.geojson",
+      "sha256": "93ee6c91c267880dfe365bcd7fbc14704b013a0fb5d507443d50d10d9924ad9e",
+      "size": 51227
+     }
+    ],
+    "name": "bolivia.tar.zst",
+    "sha256": "ed7ec82bef6419edc203b0ce9fe3b8a602bb77b86e3eb7851be0a19963c2e921",
+    "size": 63177426
+   },
+   "epoch": "82d8412baf8f665d",
+   "epoch_started": "2026-12-18T12:15:11Z",
+   "files": {
+    "areas": {
+     "name": "bolivia.areas",
+     "sha256": "7af783f21369fea02db9322d1c3cf8bbc76a8c378a1ffa2f2cd2995df095b3ec",
+     "size": 57735
+    },
+    "hxb": {
+     "name": "bolivia.1m.hxb",
+     "sha256": "f255376e023215cbda671f5873a5235541a1f24688371de657e28bbbcc55c3df",
+     "size": 46713503
+    },
+    "route": {
+     "name": "bolivia.route",
+     "sha256": "b76c55cf67e2e5a3cfd52bcab1afb4c101965826208dc4d91737976296176a87",
+     "size": 20008264
+    },
+    "search": {
+     "name": "bolivia.search",
+     "sha256": "9db7a29911ccd349cea6c515fa5c7f996495e5af824d67ce2cf69b60ba06ba19",
+     "size": 9082002
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "bolivia",
+   "release": "data-2026-12-18-r50292364047",
+   "sequenceNumber": 125045,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-18T12:00:00Z"
+  }
+ ],
+ "day": "20261218",
+ "epoch": "82d8412baf8f665d",
+ "region": "bolivia",
+ "schema": 1
+}
