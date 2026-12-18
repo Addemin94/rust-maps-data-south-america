@@ -44,9 +44,10 @@
   "regions": [
     {
       "id": "argentina",
-      "osmfr": "south-america/argentina",
+      "osmfr_parent": "south-america",
+      "poly": "pipeline/polys/argentina.geojson",
       "sources": [
-        "openstreetmap.fr"
+        "openstreetmap.fr-parent"
       ],
       "enabled": true,
       "tolerance": 1,
@@ -74,9 +75,10 @@
     },
     {
       "id": "brazil",
-      "osmfr": "south-america/brazil",
+      "osmfr_parent": "south-america",
+      "poly": "pipeline/polys/brazil.geojson",
       "sources": [
-        "openstreetmap.fr"
+        "openstreetmap.fr-parent"
       ],
       "enabled": true,
       "tolerance": 1,
@@ -94,9 +96,10 @@
     },
     {
       "id": "chile",
-      "osmfr": "south-america/chile",
+      "osmfr_parent": "south-america",
+      "poly": "pipeline/polys/chile.geojson",
       "sources": [
-        "openstreetmap.fr"
+        "openstreetmap.fr-parent"
       ],
       "enabled": true,
       "tolerance": 1
@@ -123,36 +126,40 @@
     },
     {
       "id": "falkland-islands",
-      "osmfr": "south-america/falkland",
+      "osmfr_parent": "south-america",
+      "poly": "pipeline/polys/falkland-islands.geojson",
       "sources": [
-        "openstreetmap.fr"
+        "openstreetmap.fr-parent"
       ],
       "enabled": true,
       "tolerance": 1
     },
     {
       "id": "french-guiana",
-      "osmfr": "south-america/guyane",
+      "osmfr_parent": "south-america",
+      "poly": "pipeline/polys/french-guiana.geojson",
       "sources": [
-        "openstreetmap.fr"
+        "openstreetmap.fr-parent"
       ],
       "enabled": true,
       "tolerance": 1
     },
     {
       "id": "guyana",
-      "osmfr": "south-america/guyana",
+      "osmfr_parent": "south-america",
+      "poly": "pipeline/polys/guyana.geojson",
       "sources": [
-        "openstreetmap.fr"
+        "openstreetmap.fr-parent"
       ],
       "enabled": true,
       "tolerance": 1
     },
     {
       "id": "paraguay",
-      "osmfr": "south-america/paraguay",
+      "osmfr_parent": "south-america",
+      "poly": "pipeline/polys/paraguay.geojson",
       "sources": [
-        "openstreetmap.fr"
+        "openstreetmap.fr-parent"
       ],
       "enabled": true,
       "tolerance": 1
@@ -169,9 +176,10 @@
     },
     {
       "id": "suriname",
-      "osmfr": "south-america/suriname",
+      "osmfr_parent": "south-america",
+      "poly": "pipeline/polys/suriname.geojson",
       "sources": [
-        "openstreetmap.fr"
+        "openstreetmap.fr-parent"
       ],
       "enabled": true,
       "tolerance": 1
@@ -188,9 +196,10 @@
     },
     {
       "id": "venezuela",
-      "osmfr": "south-america/venezuela",
+      "osmfr_parent": "south-america",
+      "poly": "pipeline/polys/venezuela.geojson",
       "sources": [
-        "openstreetmap.fr"
+        "openstreetmap.fr-parent"
       ],
       "enabled": true,
       "tolerance": 1

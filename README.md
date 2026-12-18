@@ -14,9 +14,11 @@ reusable workflows, documented in its `pipeline/README.md`) and the planet diffs
 | **`latest.json`**, `graph/` | on `main`: the newest build of every region and the patch graph; read by `rust-maps fetch` / `update` through the hub's index |
 | **This repo's pipeline** | `pipeline/regions.json` (the regions, `data_repo`, `hub_repo`), `pipeline/polys/`, and `.github/workflows/build-maps.yml`, `schedule.yml` (daily, 14:00 UTC) and `bases.yml`, calling the hub's at a pinned commit |
 
-**Regions** (14), all from openstreetmap.fr:
-- **9 from their own osm.fr extract:** `argentina`, `brazil`, `chile`, `falkland-islands`, `french-guiana`, `guyana`, `paraguay`, `suriname`, `venezuela`.
-- **5 cut from osm.fr's south america extract** (no extract of their own; `bases.yml`, polygon in `pipeline/polys/`): `bolivia`, `colombia`, `ecuador`, `peru`, `uruguay`.
+**Regions** (14): `argentina`, `bolivia`, `brazil`, `chile`, `colombia`, `ecuador`, `falkland-islands`, `french-guiana`, `guyana`, `paraguay`, `peru`, `suriname`, `uruguay`, `venezuela`. All are **cut from osm.fr's
+south-america extract**, downloaded once per re-cut by `bases.yml` (`rust-maps extract`, polygon in
+`pipeline/polys/`: osm.fr's extract polygon, or the country boundary where osm.fr has no
+extract); the schedule gate re-cuts every 35 days when the extract is newer, and every build
+rolls the regions forward with the planet's hourly diffs.
 
 ## Licence
 
