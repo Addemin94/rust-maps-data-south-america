@@ -1,0 +1,177 @@
+{
+  "binaries": "latest",
+  "pipeline_suffix": "r2",
+  "data_repo": "Addemin94/rust-maps-data-south-america",
+  "hub_repo": "Addemin94/rust-maps-data",
+  "sources": [
+    {
+      "name": "openstreetmap.fr",
+      "region_key": "osmfr",
+      "pbf": "https://download.openstreetmap.fr/extracts/{path}-latest.osm.pbf",
+      "md5": null,
+      "state": "https://download.openstreetmap.fr/extracts/{path}.state.txt",
+      "poly": "https://download.openstreetmap.fr/polygons/{path}.poly"
+    },
+    {
+      "name": "openstreetmap.fr-parent",
+      "region_key": "osmfr_parent",
+      "pbf": "https://download.openstreetmap.fr/extracts/{path}-latest.osm.pbf",
+      "md5": null,
+      "state": "https://download.openstreetmap.fr/extracts/{path}.state.txt",
+      "poly": null
+    }
+  ],
+  "keep_releases_per_region": 2,
+  "patches": {
+    "enabled": true,
+    "bases": 2,
+    "epoch_max_days": 28,
+    "state_release": "builder-state",
+    "hourly": true,
+    "levels": [
+      24
+    ],
+    "epoch_edge": false,
+    "keep_patch_days": 28,
+    "resync_days": 35,
+    "note": "rust-maps builder: every build of an epoch is encoded against the previous build's epoch and ships patches from the previous build and the last daily anchor (levels [24]: the first build of each UTC day is a daily anchor with full files); a fresh epoch after epoch_max_days or a pipeline_version change. hourly: every run (6 h cron) rolls each region forward with the planet's hourly diffs (`replication`, downloaded once per run), clipped to the region's extract polygon (builder --poly); the OSM state (the PBF, saved by each daily anchor; the builds in between re-apply the run's cached planet diffs since) lives in `state_release`; an extract (openstreetmap.fr) only for the first build or a resync every resync_days (35); nodes the OSM API budget left out at the edge stay pending and later anchors ask for them; regions without an osm.fr extract are cut from its europe extract by bases.yml (never re-downloaded automatically).",
+    "replication": "https://planet.openstreetmap.org/replication/hour",
+    "api_budget_per_run": 500,
+    "api_budget_per_region": 6
+  },
+  "keep_binary_releases": 5,
+  "cut_sets": {},
+  "regions": [
+    {
+      "id": "argentina",
+      "osmfr": "south-america/argentina",
+      "sources": [
+        "openstreetmap.fr"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "bolivia",
+      "osmfr_parent": "south-america",
+      "poly": "pipeline/polys/bolivia.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "brazil",
+      "osmfr": "south-america/brazil",
+      "sources": [
+        "openstreetmap.fr"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "chile",
+      "osmfr": "south-america/chile",
+      "sources": [
+        "openstreetmap.fr"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "colombia",
+      "osmfr_parent": "south-america",
+      "poly": "pipeline/polys/colombia.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "ecuador",
+      "osmfr_parent": "south-america",
+      "poly": "pipeline/polys/ecuador.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "falkland-islands",
+      "osmfr": "south-america/falkland",
+      "sources": [
+        "openstreetmap.fr"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "french-guiana",
+      "osmfr": "south-america/guyane",
+      "sources": [
+        "openstreetmap.fr"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "guyana",
+      "osmfr": "south-america/guyana",
+      "sources": [
+        "openstreetmap.fr"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "paraguay",
+      "osmfr": "south-america/paraguay",
+      "sources": [
+        "openstreetmap.fr"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "peru",
+      "osmfr_parent": "south-america",
+      "poly": "pipeline/polys/peru.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "suriname",
+      "osmfr": "south-america/suriname",
+      "sources": [
+        "openstreetmap.fr"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "uruguay",
+      "osmfr_parent": "south-america",
+      "poly": "pipeline/polys/uruguay.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "venezuela",
+      "osmfr": "south-america/venezuela",
+      "sources": [
+        "openstreetmap.fr"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    }
+  ]
+}
