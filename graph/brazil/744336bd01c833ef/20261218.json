@@ -67,6 +67,79 @@
    "sequenceNumber": 125045,
    "stream": "https://planet.openstreetmap.org/replication/hour",
    "timestamp": "2026-12-18T12:00:00Z"
+  },
+  {
+   "build": "20261218T1400Z",
+   "built": "2026-12-18T14:56:02Z",
+   "epoch": "744336bd01c833ef",
+   "epoch_started": "2026-12-18T12:33:55Z",
+   "files": {
+    "areas": {
+     "name": "brazil.areas",
+     "sha256": "1ca47e56db5166ead542827771d2fe5f0c506891189f77cac76102241473e56a",
+     "size": 2222023
+    },
+    "hxb": {
+     "name": "brazil.1m.hxb",
+     "sha256": "1341f6087a2961c63440d56aa316361d4ed9b2274a38d04fabd378971af5d11e",
+     "size": 579902527
+    },
+    "route": {
+     "name": "brazil.route",
+     "sha256": "80933eb7d19329e7ee498cb84912ed05b76fa71f50bdad775e29a5e33298a406",
+     "size": 269225936
+    },
+    "search": {
+     "name": "brazil.search",
+     "sha256": "a09302b9f6b84ab57c6973e0faef4957cc9606aa720a01a8f4bb8dcafa8616f5",
+     "size": 215727000
+    }
+   },
+   "full": false,
+   "level": 0,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "46128094c0d2f266012094d044d90685dc70200ceb337fc92b1b3b4d38993aac",
+      "from": "20261218T1200Z",
+      "name": "brazil.20261218T1400Z.areas.from-46128094c0d2.patch",
+      "sha256": "651f070cef6b8f849a52feacb606ca75bab9f9f49d7929e76b7498de4a8fced2",
+      "size": 27673
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "6be1d32b2243174f58252277a821a962998717066edaae3fc2c5bd8661ab9dfb",
+      "from": "20261218T1200Z",
+      "name": "brazil.20261218T1400Z.1m.from-6be1d32b2243.patch",
+      "sha256": "724c93345c1fde610db512a70971c244ad80a79f310ff413f1f363207eed43b8",
+      "size": 3498142
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "91d236a9896b15a99027c92eeb0c76fd7fe26ae25a41a09d5f5fbaf4e1028f44",
+      "from": "20261218T1200Z",
+      "name": "brazil.20261218T1400Z.route.from-91d236a9896b.patch",
+      "sha256": "709c6377fe4a26e078920f7b124ede08f59979fa6a1690798c0fd24ef358849b",
+      "size": 778580
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "a2a8b1cd635e5d2cde385fd228c70a2e00d0038c1be2e0e6781a77dfd69b7d86",
+      "from": "20261218T1200Z",
+      "name": "brazil.20261218T1400Z.search.from-a2a8b1cd635e.patch",
+      "sha256": "1296b6d76b16eb0fc71b8d3dc84f0ea5ed2c2729e83b1d4eb9850c12dd3a9c52",
+      "size": 5358
+     }
+    ]
+   },
+   "region": "brazil",
+   "release": "patches-2026-12-18",
+   "sequenceNumber": 125047,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-18T14:00:00Z"
   }
  ],
  "day": "20261218",
