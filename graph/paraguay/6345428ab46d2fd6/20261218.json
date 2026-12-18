@@ -67,6 +67,79 @@
    "sequenceNumber": 125045,
    "stream": "https://planet.openstreetmap.org/replication/hour",
    "timestamp": "2026-12-18T12:00:00Z"
+  },
+  {
+   "build": "20261218T1400Z",
+   "built": "2026-12-18T14:49:11Z",
+   "epoch": "6345428ab46d2fd6",
+   "epoch_started": "2026-12-18T12:44:08Z",
+   "files": {
+    "areas": {
+     "name": "paraguay.areas",
+     "sha256": "00ed08e37cdf9eae2e1321c31656b496cf60b010b7afb9bffd92a55cd4935822",
+     "size": 72077
+    },
+    "hxb": {
+     "name": "paraguay.1m.hxb",
+     "sha256": "09094a5649fcccad37cab912d7519e3c69d88c419476a5ca91a8bbb811b7db17",
+     "size": 32742095
+    },
+    "route": {
+     "name": "paraguay.route",
+     "sha256": "9cd962f8cc94f647d5aa9f7ee5b788c24f160183964267e1ba136b5213ed8928",
+     "size": 8673560
+    },
+    "search": {
+     "name": "paraguay.search",
+     "sha256": "c3fdc1a6df18624c5e8a6d9f5c9a50903993266066908034556a534fd8ef26b6",
+     "size": 4290011
+    }
+   },
+   "full": false,
+   "level": 0,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "7361befe293dfabe9c2f14f81ea762f385efff525520e43c664a8482312d0e07",
+      "from": "20261218T1200Z",
+      "name": "paraguay.20261218T1400Z.areas.from-7361befe293d.patch",
+      "sha256": "cfefc9fb1bdce924d0b6e0ac6cd16041955d63961f0f8bec801874959b738952",
+      "size": 124
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "679d5fb5ac26eb078f0cc8afb72d3ea8a752bc7e4d43aa4cffbd6a79d5491447",
+      "from": "20261218T1200Z",
+      "name": "paraguay.20261218T1400Z.1m.from-679d5fb5ac26.patch",
+      "sha256": "729c52462302948f438b9de332b188201261fa95561ae821c16989966decce68",
+      "size": 4889
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "fed3f3e028a8306676f84a682e2ff276b42dae61be87656bd1e3a8a5fbed4632",
+      "from": "20261218T1200Z",
+      "name": "paraguay.20261218T1400Z.route.from-fed3f3e028a8.patch",
+      "sha256": "b96edb12ec6216fe136f1dd5fb69c0b3644eb9d3dafb4150da5d1c88521784d8",
+      "size": 2572
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "6a1b545eafc8630b3ce09c6350edafdbd7a1d8061d25343d01379ae2c0ee0d0a",
+      "from": "20261218T1200Z",
+      "name": "paraguay.20261218T1400Z.search.from-6a1b545eafc8.patch",
+      "sha256": "2d51e49e5c30b0a5de9d16aa246b0eab75fe470dfe48a349785878c5dc28bbfb",
+      "size": 849
+     }
+    ]
+   },
+   "region": "paraguay",
+   "release": "patches-2026-12-18",
+   "sequenceNumber": 125047,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-18T14:00:00Z"
   }
  ],
  "day": "20261218",
