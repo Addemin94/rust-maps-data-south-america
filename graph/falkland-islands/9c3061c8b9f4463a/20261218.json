@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261218T1200Z",
+   "built": "2026-12-18T12:34:34Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "falkland-islands.1m.hxb",
+      "sha256": "bb60b1542242efd8c42dacc3464c1635dd9f62f1fdc1fe1925880373861a0817",
+      "size": 1352455
+     },
+     {
+      "name": "falkland-islands.route",
+      "sha256": "f99ce9ba26222ee4e798d67881dbff0c33f87c918f10a43db7fc044ba75a0f2e",
+      "size": 79624
+     },
+     {
+      "name": "falkland-islands.areas",
+      "sha256": "e806dc86e4fdad72f3a86b832bc82aa6dc3e37e138a403efb978389d6939953b",
+      "size": 6316
+     },
+     {
+      "name": "falkland-islands.search",
+      "sha256": "fe7652e1ba4631963eec7fa4ce94fafb50531972b2a4b06e55f7e51da253a689",
+      "size": 176111
+     },
+     {
+      "name": "falkland-islands.coverage.geojson",
+      "sha256": "3783681cf8f9fe6fca0a87bfff3a58508bf5539e21b759a05434d6ab0cb066ac",
+      "size": 1742
+     }
+    ],
+    "name": "falkland-islands.tar.zst",
+    "sha256": "87a0a7f9352069fb188b0d51b80a68b499187da26f066b86a26a94b4124318bc",
+    "size": 1503478
+   },
+   "epoch": "9c3061c8b9f4463a",
+   "epoch_started": "2026-12-18T12:34:34Z",
+   "files": {
+    "areas": {
+     "name": "falkland-islands.areas",
+     "sha256": "e806dc86e4fdad72f3a86b832bc82aa6dc3e37e138a403efb978389d6939953b",
+     "size": 6316
+    },
+    "hxb": {
+     "name": "falkland-islands.1m.hxb",
+     "sha256": "bb60b1542242efd8c42dacc3464c1635dd9f62f1fdc1fe1925880373861a0817",
+     "size": 1352455
+    },
+    "route": {
+     "name": "falkland-islands.route",
+     "sha256": "f99ce9ba26222ee4e798d67881dbff0c33f87c918f10a43db7fc044ba75a0f2e",
+     "size": 79624
+    },
+    "search": {
+     "name": "falkland-islands.search",
+     "sha256": "fe7652e1ba4631963eec7fa4ce94fafb50531972b2a4b06e55f7e51da253a689",
+     "size": 176111
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "falkland-islands",
+   "release": "data-2026-12-18-r50292364047",
+   "sequenceNumber": 125045,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-18T12:00:00Z"
+  }
+ ],
+ "day": "20261218",
+ "epoch": "9c3061c8b9f4463a",
+ "region": "falkland-islands",
+ "schema": 1
+}
