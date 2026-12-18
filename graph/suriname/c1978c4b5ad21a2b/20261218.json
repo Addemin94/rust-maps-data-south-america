@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261218T1200Z",
+   "built": "2026-12-18T12:47:57Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "suriname.1m.hxb",
+      "sha256": "6fcd75c4213a6e73c6518c27046a2051f01f8caea7d13964eaf6d12c797db5a7",
+      "size": 6041059
+     },
+     {
+      "name": "suriname.route",
+      "sha256": "97400d983d52cd5d8e5479d33b6fe44214c93b01ea1f2bacec771ed4672cd1c6",
+      "size": 831472
+     },
+     {
+      "name": "suriname.areas",
+      "sha256": "294b1bc2650c9bed307993d817494e8bbf61f4d32925fd81eabaaf45b781d990",
+      "size": 7406
+     },
+     {
+      "name": "suriname.search",
+      "sha256": "41a1860a374f8ebfc4098fe632877f5e2c6ac69933c5ad01fce5707fa6e48e57",
+      "size": 1047137
+     },
+     {
+      "name": "suriname.coverage.geojson",
+      "sha256": "22b696f2cb4497f614afed4bc472732ee09c47f9aaa30aec272049cf9d7c562c",
+      "size": 9938
+     }
+    ],
+    "name": "suriname.tar.zst",
+    "sha256": "9ae36f50011965f35786ac41d962fb1f8d82e74aa951f726e85fffee67f92d7b",
+    "size": 7184557
+   },
+   "epoch": "c1978c4b5ad21a2b",
+   "epoch_started": "2026-12-18T12:47:57Z",
+   "files": {
+    "areas": {
+     "name": "suriname.areas",
+     "sha256": "294b1bc2650c9bed307993d817494e8bbf61f4d32925fd81eabaaf45b781d990",
+     "size": 7406
+    },
+    "hxb": {
+     "name": "suriname.1m.hxb",
+     "sha256": "6fcd75c4213a6e73c6518c27046a2051f01f8caea7d13964eaf6d12c797db5a7",
+     "size": 6041059
+    },
+    "route": {
+     "name": "suriname.route",
+     "sha256": "97400d983d52cd5d8e5479d33b6fe44214c93b01ea1f2bacec771ed4672cd1c6",
+     "size": 831472
+    },
+    "search": {
+     "name": "suriname.search",
+     "sha256": "41a1860a374f8ebfc4098fe632877f5e2c6ac69933c5ad01fce5707fa6e48e57",
+     "size": 1047137
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "suriname",
+   "release": "data-2026-12-18-r50292364047",
+   "sequenceNumber": 125045,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-18T12:00:00Z"
+  }
+ ],
+ "day": "20261218",
+ "epoch": "c1978c4b5ad21a2b",
+ "region": "suriname",
+ "schema": 1
+}
