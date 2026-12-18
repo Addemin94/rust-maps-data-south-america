@@ -67,6 +67,79 @@
    "sequenceNumber": 125045,
    "stream": "https://planet.openstreetmap.org/replication/hour",
    "timestamp": "2026-12-18T12:00:00Z"
+  },
+  {
+   "build": "20261218T1400Z",
+   "built": "2026-12-18T14:50:21Z",
+   "epoch": "6ca36091e7a7d795",
+   "epoch_started": "2026-12-18T12:36:54Z",
+   "files": {
+    "areas": {
+     "name": "french-guiana.areas",
+     "sha256": "a4fa5086c85a1955d8bcd70e6d2d7b7cdbc8558348130e2b6391ddb18de91018",
+     "size": 6284
+    },
+    "hxb": {
+     "name": "french-guiana.1m.hxb",
+     "sha256": "9dea79248030b6fc3830fcddda5f242db6c1df03456c0af5a108e458ae653e29",
+     "size": 3888574
+    },
+    "route": {
+     "name": "french-guiana.route",
+     "sha256": "52bdf7a1f3a7f34d9f202f765d7cbbe0c47d6a4f20000cd7771d9b3fb1b274bb",
+     "size": 525744
+    },
+    "search": {
+     "name": "french-guiana.search",
+     "sha256": "24dc0cecf77ea8ec0b6f85392f492d472663e6079c35a8fad48455266a0dc7a2",
+     "size": 997378
+    }
+   },
+   "full": false,
+   "level": 0,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "08ce54cfb4af7426d10435969a444334abaa576fc1a6cab3367409b0713ef9b5",
+      "from": "20261218T1200Z",
+      "name": "french-guiana.20261218T1400Z.areas.from-08ce54cfb4af.patch",
+      "sha256": "a5df4cfed4e711e6a63a91464836903f8a0521b733f33f910468fce9fdd6fddf",
+      "size": 122
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "b5eb4386570b4f574b450908e22904d87e5666c63da1d90185c02a0857cb9946",
+      "from": "20261218T1200Z",
+      "name": "french-guiana.20261218T1400Z.1m.from-b5eb4386570b.patch",
+      "sha256": "4a421901a5e1984cfd5c156f17f9a3eb33c31be5019ff18e782c80440311ad87",
+      "size": 165976
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "56afbdfba152a5cecbd6679fab7fee0c486ee3c69ed5aa7166a8369056493c9d",
+      "from": "20261218T1200Z",
+      "name": "french-guiana.20261218T1400Z.route.from-56afbdfba152.patch",
+      "sha256": "477531581dd496dc43a93f772ad8d5f110421a94377241f89e85358cb88a3917",
+      "size": 2967
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "905622ea898d58625916aaa692ee990821d9a95b1adb71549528c92ab0d9a1b3",
+      "from": "20261218T1200Z",
+      "name": "french-guiana.20261218T1400Z.search.from-905622ea898d.patch",
+      "sha256": "ac8660ec7d8b036af5e8e6e33bdb48d562b277944ba60e2c5ec63e4e88cec425",
+      "size": 635
+     }
+    ]
+   },
+   "region": "french-guiana",
+   "release": "patches-2026-12-18",
+   "sequenceNumber": 125047,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-18T14:00:00Z"
   }
  ],
  "day": "20261218",
