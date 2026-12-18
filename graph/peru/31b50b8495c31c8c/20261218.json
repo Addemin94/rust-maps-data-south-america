@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261218T1200Z",
+   "built": "2026-12-18T12:13:10Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "peru.1m.hxb",
+      "sha256": "b072e3e669864c48341ae0c9d7a08271d958d9fc8ec8a11971cfa0fbaad46cd2",
+      "size": 70850696
+     },
+     {
+      "name": "peru.route",
+      "sha256": "589c3a3d131ad34c4575a3b4da03ca4c2f74620cb8955f647ce351a3bcb7e542",
+      "size": 31597608
+     },
+     {
+      "name": "peru.areas",
+      "sha256": "fa0b68e558fbeb4158b18318fde56b6fbb389d9a0b240b95061a5d6ea06dc955",
+      "size": 137314
+     },
+     {
+      "name": "peru.search",
+      "sha256": "8f415203015f05c17b1b29dcd8199a167c25869e6f8829e86f9bd023e5dab38b",
+      "size": 26478257
+     },
+     {
+      "name": "peru.coverage.geojson",
+      "sha256": "8608f069030fcdf1887e988a05f5673891febf41ee87b6989d1cb2d74cd60ed7",
+      "size": 50393
+     }
+    ],
+    "name": "peru.tar.zst",
+    "sha256": "2fdd265dabaa1cc48e46a97c9a4da32af74d65ea4c4f619419434f8286c1dd66",
+    "size": 103581859
+   },
+   "epoch": "31b50b8495c31c8c",
+   "epoch_started": "2026-12-18T12:13:10Z",
+   "files": {
+    "areas": {
+     "name": "peru.areas",
+     "sha256": "fa0b68e558fbeb4158b18318fde56b6fbb389d9a0b240b95061a5d6ea06dc955",
+     "size": 137314
+    },
+    "hxb": {
+     "name": "peru.1m.hxb",
+     "sha256": "b072e3e669864c48341ae0c9d7a08271d958d9fc8ec8a11971cfa0fbaad46cd2",
+     "size": 70850696
+    },
+    "route": {
+     "name": "peru.route",
+     "sha256": "589c3a3d131ad34c4575a3b4da03ca4c2f74620cb8955f647ce351a3bcb7e542",
+     "size": 31597608
+    },
+    "search": {
+     "name": "peru.search",
+     "sha256": "8f415203015f05c17b1b29dcd8199a167c25869e6f8829e86f9bd023e5dab38b",
+     "size": 26478257
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "peru",
+   "release": "data-2026-12-18-r50292364047",
+   "sequenceNumber": 125045,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-18T12:00:00Z"
+  }
+ ],
+ "day": "20261218",
+ "epoch": "31b50b8495c31c8c",
+ "region": "peru",
+ "schema": 1
+}
