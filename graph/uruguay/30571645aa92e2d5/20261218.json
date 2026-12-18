@@ -67,6 +67,79 @@
    "sequenceNumber": 125045,
    "stream": "https://planet.openstreetmap.org/replication/hour",
    "timestamp": "2026-12-18T12:00:00Z"
+  },
+  {
+   "build": "20261218T1400Z",
+   "built": "2026-12-18T14:49:40Z",
+   "epoch": "30571645aa92e2d5",
+   "epoch_started": "2026-12-18T12:16:44Z",
+   "files": {
+    "areas": {
+     "name": "uruguay.areas",
+     "sha256": "3ed9573aad74bfb21ae33b66d4437e7cf51b561777b9d5d80cbd5cc95bf6f6e3",
+     "size": 36550
+    },
+    "hxb": {
+     "name": "uruguay.1m.hxb",
+     "sha256": "4e93c90f6d9c787c8e131b1aae60c1148c5743a35bf7163f758be2f0e083ba45",
+     "size": 20061931
+    },
+    "route": {
+     "name": "uruguay.route",
+     "sha256": "8da95f6055dcf5ed25ebe10d2dfd9996e540f77786471dc317413a0f169c4010",
+     "size": 4206200
+    },
+    "search": {
+     "name": "uruguay.search",
+     "sha256": "9a9efee3ae82230b8ff77b900d2f5c555e97219260e97fe3bab811ea394ea410",
+     "size": 13402212
+    }
+   },
+   "full": false,
+   "level": 0,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "ceee275f217db8c4ec126d8bd759ee0ad3fd0b75453fc24789ac16659ced99bd",
+      "from": "20261218T1200Z",
+      "name": "uruguay.20261218T1400Z.areas.from-ceee275f217d.patch",
+      "sha256": "fb5ac49e086b3aeaf50465058743fc46042ca817fc5aa8908e66e02fc122eb4a",
+      "size": 143
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "194588f49142bae2ebb5b3519cef9b1773374b4b36f5f243637769c15baeaafa",
+      "from": "20261218T1200Z",
+      "name": "uruguay.20261218T1400Z.1m.from-194588f49142.patch",
+      "sha256": "f8f567f98201830f097439c1da8e5ca380b59b12ab398dcf55fbd0e41f85de6f",
+      "size": 22915
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "96cda5bbe9e8d041c9907238f3a0b636b82627b870f8380102b7b1a9f2813ee9",
+      "from": "20261218T1200Z",
+      "name": "uruguay.20261218T1400Z.route.from-96cda5bbe9e8.patch",
+      "sha256": "0243d4cea5a9b81547fb2bbd33a6485eeb74c72202d5e3bab5f714c48e52064f",
+      "size": 2594
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "a433571f9a1ce878b8abe52aaccf0627cf366250847d0b30ea2c13588f0ba28b",
+      "from": "20261218T1200Z",
+      "name": "uruguay.20261218T1400Z.search.from-a433571f9a1c.patch",
+      "sha256": "90727a3d4c1e24e0ded7d3d2cd749d0b332f744e15502b44b20113bb843924ca",
+      "size": 819
+     }
+    ]
+   },
+   "region": "uruguay",
+   "release": "patches-2026-12-18",
+   "sequenceNumber": 125047,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-18T14:00:00Z"
   }
  ],
  "day": "20261218",
