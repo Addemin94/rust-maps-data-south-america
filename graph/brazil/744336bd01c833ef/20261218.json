@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261218T1200Z",
+   "built": "2026-12-18T12:33:55Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "brazil.1m.hxb",
+      "sha256": "6be1d32b2243174f58252277a821a962998717066edaae3fc2c5bd8661ab9dfb",
+      "size": 579777280
+     },
+     {
+      "name": "brazil.route",
+      "sha256": "91d236a9896b15a99027c92eeb0c76fd7fe26ae25a41a09d5f5fbaf4e1028f44",
+      "size": 269216528
+     },
+     {
+      "name": "brazil.areas",
+      "sha256": "46128094c0d2f266012094d044d90685dc70200ceb337fc92b1b3b4d38993aac",
+      "size": 2222021
+     },
+     {
+      "name": "brazil.search",
+      "sha256": "a2a8b1cd635e5d2cde385fd228c70a2e00d0038c1be2e0e6781a77dfd69b7d86",
+      "size": 215726345
+     },
+     {
+      "name": "brazil.coverage.geojson",
+      "sha256": "93c7df496aba0ecc273a427bc5edc48f3d40a9b62f1d8a68d5ba2b7bc9219a46",
+      "size": 5501
+     }
+    ],
+    "name": "brazil.tar.zst",
+    "sha256": "ee878662bcbe775ee98c3c201f3e7c07682ceb1a7f1cfef9534a52f6527aa498",
+    "size": 840531173
+   },
+   "epoch": "744336bd01c833ef",
+   "epoch_started": "2026-12-18T12:33:55Z",
+   "files": {
+    "areas": {
+     "name": "brazil.areas",
+     "sha256": "46128094c0d2f266012094d044d90685dc70200ceb337fc92b1b3b4d38993aac",
+     "size": 2222021
+    },
+    "hxb": {
+     "name": "brazil.1m.hxb",
+     "sha256": "6be1d32b2243174f58252277a821a962998717066edaae3fc2c5bd8661ab9dfb",
+     "size": 579777280
+    },
+    "route": {
+     "name": "brazil.route",
+     "sha256": "91d236a9896b15a99027c92eeb0c76fd7fe26ae25a41a09d5f5fbaf4e1028f44",
+     "size": 269216528
+    },
+    "search": {
+     "name": "brazil.search",
+     "sha256": "a2a8b1cd635e5d2cde385fd228c70a2e00d0038c1be2e0e6781a77dfd69b7d86",
+     "size": 215726345
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "brazil",
+   "release": "data-2026-12-18-r50292364047",
+   "sequenceNumber": 125045,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-18T12:00:00Z"
+  }
+ ],
+ "day": "20261218",
+ "epoch": "744336bd01c833ef",
+ "region": "brazil",
+ "schema": 1
+}
