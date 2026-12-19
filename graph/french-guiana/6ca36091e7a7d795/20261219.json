@@ -1,0 +1,141 @@
+{
+ "builds": [
+  {
+   "build": "20261219T1700Z",
+   "built": "2026-12-19T17:48:59Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "french-guiana.1m.hxb",
+      "sha256": "e567e839650f7bcd3ae5a42f1af58e45d626cd8037cf6aa16a5acc997c07abbb",
+      "size": 3901394
+     },
+     {
+      "name": "french-guiana.route",
+      "sha256": "20118173e6d6fb741b43dca9ad271cfb95fbdda4499202237df708218ba35887",
+      "size": 528880
+     },
+     {
+      "name": "french-guiana.areas",
+      "sha256": "9d12690bdbcff0c5206729d8ade9cbaf21028c59a22b852c5f4040186a5c61a1",
+      "size": 6284
+     },
+     {
+      "name": "french-guiana.search",
+      "sha256": "51e3619e42c1ae0d98c17bbe0c96346a650799404b40d591d0cf5a4b9e875109",
+      "size": 997217
+     },
+     {
+      "name": "french-guiana.coverage.geojson",
+      "sha256": "bf334ee9342bac66e7be7a43f58293f8e3b1d73ad19c0783b25232f7385f9bc6",
+      "size": 6773
+     }
+    ],
+    "name": "french-guiana.tar.zst",
+    "sha256": "33ee9dab0c7b72dcc84a21421c6566e356d10587119c5cb17603be2a794fad9e",
+    "size": 4805014
+   },
+   "epoch": "6ca36091e7a7d795",
+   "epoch_started": "2026-12-18T12:36:54Z",
+   "files": {
+    "areas": {
+     "name": "french-guiana.areas",
+     "sha256": "9d12690bdbcff0c5206729d8ade9cbaf21028c59a22b852c5f4040186a5c61a1",
+     "size": 6284
+    },
+    "hxb": {
+     "name": "french-guiana.1m.hxb",
+     "sha256": "e567e839650f7bcd3ae5a42f1af58e45d626cd8037cf6aa16a5acc997c07abbb",
+     "size": 3901394
+    },
+    "route": {
+     "name": "french-guiana.route",
+     "sha256": "20118173e6d6fb741b43dca9ad271cfb95fbdda4499202237df708218ba35887",
+     "size": 528880
+    },
+    "search": {
+     "name": "french-guiana.search",
+     "sha256": "51e3619e42c1ae0d98c17bbe0c96346a650799404b40d591d0cf5a4b9e875109",
+     "size": 997217
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "a4fa5086c85a1955d8bcd70e6d2d7b7cdbc8558348130e2b6391ddb18de91018",
+      "from": "20261218T1400Z",
+      "name": "french-guiana.areas.from-a4fa5086c85a.patch",
+      "sha256": "023ba1e0ca27ada9992f4082a2f62758a5ee3a0c77b90d2d6696d02df5458496",
+      "size": 124
+     },
+     {
+      "base_sha256": "08ce54cfb4af7426d10435969a444334abaa576fc1a6cab3367409b0713ef9b5",
+      "from": "20261218T1200Z",
+      "name": "french-guiana.areas.from-08ce54cfb4af.patch",
+      "sha256": "d8e4da34b15d5986204d382ea3c9c6d448db309fd50770a1facd726ccb2414a6",
+      "size": 124
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "9dea79248030b6fc3830fcddda5f242db6c1df03456c0af5a108e458ae653e29",
+      "from": "20261218T1400Z",
+      "name": "french-guiana.1m.from-9dea79248030.patch",
+      "sha256": "b23fc72be2c0bdb37a1f09fbd4ddbf7d3140186d83d47c89f534ca6a583efb5e",
+      "size": 575957
+     },
+     {
+      "base_sha256": "b5eb4386570b4f574b450908e22904d87e5666c63da1d90185c02a0857cb9946",
+      "from": "20261218T1200Z",
+      "name": "french-guiana.1m.from-b5eb4386570b.patch",
+      "sha256": "7649816dcbee4bffa8cd192f8f615d2ab04312ddc6b82d86aa3fceb54d2e8185",
+      "size": 619576
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "52bdf7a1f3a7f34d9f202f765d7cbbe0c47d6a4f20000cd7771d9b3fb1b274bb",
+      "from": "20261218T1400Z",
+      "name": "french-guiana.route.from-52bdf7a1f3a7.patch",
+      "sha256": "6ffbcd8886c37d0b5d3779d2ad812e16151debdb0962d64ce7bd0dc76904d7aa",
+      "size": 3332
+     },
+     {
+      "base_sha256": "56afbdfba152a5cecbd6679fab7fee0c486ee3c69ed5aa7166a8369056493c9d",
+      "from": "20261218T1200Z",
+      "name": "french-guiana.route.from-56afbdfba152.patch",
+      "sha256": "a61ad881d957be36626a0dfd9736df164fa48522a263ef819ddef80440424163",
+      "size": 3964
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "24dc0cecf77ea8ec0b6f85392f492d472663e6079c35a8fad48455266a0dc7a2",
+      "from": "20261218T1400Z",
+      "name": "french-guiana.search.from-24dc0cecf77e.patch",
+      "sha256": "2e6f787da4ae2631ac42119f1d3a4e33b7914b4f32db11a3742618be2156d47b",
+      "size": 911
+     },
+     {
+      "base_sha256": "905622ea898d58625916aaa692ee990821d9a95b1adb71549528c92ab0d9a1b3",
+      "from": "20261218T1200Z",
+      "name": "french-guiana.search.from-905622ea898d.patch",
+      "sha256": "ee13c7913f19dd3c32fb63c3d82464f3bb5ff5e11b80896dfaa4b581485045ef",
+      "size": 931
+     }
+    ]
+   },
+   "region": "french-guiana",
+   "release": "data-2026-12-19-r50518687039",
+   "sequenceNumber": 125074,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-19T17:00:00Z"
+  }
+ ],
+ "day": "20261219",
+ "epoch": "6ca36091e7a7d795",
+ "region": "french-guiana",
+ "schema": 1
+}
