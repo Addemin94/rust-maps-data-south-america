@@ -1,0 +1,141 @@
+{
+ "builds": [
+  {
+   "build": "20261219T1700Z",
+   "built": "2026-12-19T17:49:16Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "falkland-islands.1m.hxb",
+      "sha256": "f91aaf40d04a9b1eff8dd50d5545858cea7d5660de8a64706030e18a06be9f5f",
+      "size": 1352608
+     },
+     {
+      "name": "falkland-islands.route",
+      "sha256": "9d7b3dea5f86a175c17f263867a9d4103703c824df1e3bcd0e05c4b75c4e2d19",
+      "size": 79624
+     },
+     {
+      "name": "falkland-islands.areas",
+      "sha256": "dfd6a35323e04eab0316619c5aa20bb4ad41f37eecef80887dc3d25617b3ac94",
+      "size": 6316
+     },
+     {
+      "name": "falkland-islands.search",
+      "sha256": "2f597d4ad95bca824ef9f74a7cede334c66b22e1d5d6bbfffe8ea6780764dc72",
+      "size": 176111
+     },
+     {
+      "name": "falkland-islands.coverage.geojson",
+      "sha256": "3783681cf8f9fe6fca0a87bfff3a58508bf5539e21b759a05434d6ab0cb066ac",
+      "size": 1742
+     }
+    ],
+    "name": "falkland-islands.tar.zst",
+    "sha256": "da81b160f396e94ff52840edf354866639506faafa7d496c1a9024006ae23611",
+    "size": 1503481
+   },
+   "epoch": "9c3061c8b9f4463a",
+   "epoch_started": "2026-12-18T12:34:34Z",
+   "files": {
+    "areas": {
+     "name": "falkland-islands.areas",
+     "sha256": "dfd6a35323e04eab0316619c5aa20bb4ad41f37eecef80887dc3d25617b3ac94",
+     "size": 6316
+    },
+    "hxb": {
+     "name": "falkland-islands.1m.hxb",
+     "sha256": "f91aaf40d04a9b1eff8dd50d5545858cea7d5660de8a64706030e18a06be9f5f",
+     "size": 1352608
+    },
+    "route": {
+     "name": "falkland-islands.route",
+     "sha256": "9d7b3dea5f86a175c17f263867a9d4103703c824df1e3bcd0e05c4b75c4e2d19",
+     "size": 79624
+    },
+    "search": {
+     "name": "falkland-islands.search",
+     "sha256": "2f597d4ad95bca824ef9f74a7cede334c66b22e1d5d6bbfffe8ea6780764dc72",
+     "size": 176111
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "d31a5f21fccd5b27cd982fd6c548364b7ab5655765e190ba7722039546206116",
+      "from": "20261218T1400Z",
+      "name": "falkland-islands.areas.from-d31a5f21fccd.patch",
+      "sha256": "0c7a6dcb37053e7a2de7eef9b1c2b25a07c166a2ec865dd8ddff205236755b70",
+      "size": 121
+     },
+     {
+      "base_sha256": "e806dc86e4fdad72f3a86b832bc82aa6dc3e37e138a403efb978389d6939953b",
+      "from": "20261218T1200Z",
+      "name": "falkland-islands.areas.from-e806dc86e4fd.patch",
+      "sha256": "92935cd0d94137ae62b8cff53b43b3a2c56c231e1d1f1760e2732d25bb1f5a3c",
+      "size": 121
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "0fba57b745dc717240f9bfa4767baeabc56d37302e49ff43f87383a742f31da5",
+      "from": "20261218T1400Z",
+      "name": "falkland-islands.1m.from-0fba57b745dc.patch",
+      "sha256": "74213d6548de18220bb7c237f13ae716a4e6485f52b88547bfe8f679eb682d72",
+      "size": 42107
+     },
+     {
+      "base_sha256": "bb60b1542242efd8c42dacc3464c1635dd9f62f1fdc1fe1925880373861a0817",
+      "from": "20261218T1200Z",
+      "name": "falkland-islands.1m.from-bb60b1542242.patch",
+      "sha256": "7af27c11422703fe0c8e182a9c75e7daae32bbe12a62b091b54797c44f52ad2a",
+      "size": 42107
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "1903d427b9f5fa05818b8354ae829c3de643d72ed504c8d31fa7fb0f3354a485",
+      "from": "20261218T1400Z",
+      "name": "falkland-islands.route.from-1903d427b9f5.patch",
+      "sha256": "2e7d09fa676619a71f41d36d0fb388c4a08bc0a6bf1e927c0f00caf3fb818913",
+      "size": 1474
+     },
+     {
+      "base_sha256": "f99ce9ba26222ee4e798d67881dbff0c33f87c918f10a43db7fc044ba75a0f2e",
+      "from": "20261218T1200Z",
+      "name": "falkland-islands.route.from-f99ce9ba2622.patch",
+      "sha256": "91dd37b7dfe0f751d5c30a9ff38419eb54c6768bc645c619a8ce472c4b684d75",
+      "size": 1474
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "987fa5e8cd88a1d7984bd319f91f640ab0d1f0567a0403d79b492f877f6daca3",
+      "from": "20261218T1400Z",
+      "name": "falkland-islands.search.from-987fa5e8cd88.patch",
+      "sha256": "9766f83062526a810e1d4ea70e00375a1eb2faacaefdfe4760f8739fd33a0603",
+      "size": 591
+     },
+     {
+      "base_sha256": "fe7652e1ba4631963eec7fa4ce94fafb50531972b2a4b06e55f7e51da253a689",
+      "from": "20261218T1200Z",
+      "name": "falkland-islands.search.from-fe7652e1ba46.patch",
+      "sha256": "9d495db4742777af1b98c3e3d50a0ee5908746f0adf1fe8d8af0e83e78b25971",
+      "size": 591
+     }
+    ]
+   },
+   "region": "falkland-islands",
+   "release": "data-2026-12-19-r50518687039",
+   "sequenceNumber": 125074,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-19T17:00:00Z"
+  }
+ ],
+ "day": "20261219",
+ "epoch": "9c3061c8b9f4463a",
+ "region": "falkland-islands",
+ "schema": 1
+}
