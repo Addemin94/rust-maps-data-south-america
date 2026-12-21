@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261221T1900Z",
+   "built": "2026-12-21T19:19:31Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "guyana.1m.hxb",
+      "sha256": "3b9266042af5d60b4269c181ed234279d1796c8ea0cbbf879534bf519846b8d7",
+      "size": 3941316
+     },
+     {
+      "name": "guyana.route",
+      "sha256": "0cb09fd2ea589ac2d8d6c1147794ee169c466e59fe0580d3913a100c016b06ab",
+      "size": 595424
+     },
+     {
+      "name": "guyana.areas",
+      "sha256": "769952885ae7c8dfe17e2cdccade51d082dc446b2c4d12640c3f6a7ffb3ad826",
+      "size": 24675
+     },
+     {
+      "name": "guyana.search",
+      "sha256": "d2e191232305230c3e9b3b84cae1b35005b6fc73b549028ec1e7d392f5874831",
+      "size": 678848
+     },
+     {
+      "name": "guyana.coverage.geojson",
+      "sha256": "3a0a6a9c8c0fe66af70fb8ca25875518cdb00230db1f9b2d7f8343feb3c95d43",
+      "size": 15413
+     }
+    ],
+    "name": "guyana.tar.zst",
+    "sha256": "abd988c8543da4fb122b11563d0eef7c5c062a7eeb9ac927d5dd7af9739b9878",
+    "size": 4718743
+   },
+   "epoch": "76ea3bcc48e0ada7",
+   "epoch_started": "2026-12-18T12:45:53Z",
+   "files": {
+    "areas": {
+     "name": "guyana.areas",
+     "sha256": "769952885ae7c8dfe17e2cdccade51d082dc446b2c4d12640c3f6a7ffb3ad826",
+     "size": 24675
+    },
+    "hxb": {
+     "logical_sha256": "c9b100b4951000c4c12ac29a9f9a016956025aa5187cc0197710a730ec514049",
+     "name": "guyana.1m.hxb",
+     "sha256": "3b9266042af5d60b4269c181ed234279d1796c8ea0cbbf879534bf519846b8d7",
+     "size": 3941316
+    },
+    "route": {
+     "name": "guyana.route",
+     "sha256": "0cb09fd2ea589ac2d8d6c1147794ee169c466e59fe0580d3913a100c016b06ab",
+     "size": 595424
+    },
+    "search": {
+     "name": "guyana.search",
+     "sha256": "d2e191232305230c3e9b3b84cae1b35005b6fc73b549028ec1e7d392f5874831",
+     "size": 678848
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "e3edfab1a92e7f74ed070d67ce6318a53b9c6a5cf577e275128bdc4709288494",
+      "from": "20261220T1400Z",
+      "name": "guyana.areas.from-e3edfab1a92e.patch",
+      "sha256": "8c883a6f8c72c455baaae1c6b966482c6011fcc309887e5fa8701439d454bb75",
+      "size": 149
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "8d21c43441820e9ea0e7fd628f7551a94bdf57762bdfb368651cad99dece70d5",
+      "from": "20261220T1400Z",
+      "name": "guyana.1m.from-8d21c4344182.patch",
+      "sha256": "73ff89ceaf7228129162553b96370b13ec069f3ae770b81eb5a03e20069e9e01",
+      "size": 330565
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "bb610986e37035fea10c2455dac5446cf56da98b37c6e06a8bb19670f53f47c2",
+      "from": "20261220T1400Z",
+      "name": "guyana.route.from-bb610986e370.patch",
+      "sha256": "d004954acf7cd581d5d821a5c110bd329b5ab18177a9026e0426c5e5978a2f43",
+      "size": 1999
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "ad0630c4271e5bea7d8395723785dd19e4ed797e9b05a07fa2a2aa4991050ddc",
+      "from": "20261220T1400Z",
+      "name": "guyana.search.from-ad0630c4271e.patch",
+      "sha256": "f7759881ddeb5d78d18fef60423d06bb3b1f2856533c59c5896e5ea5292ec721",
+      "size": 690
+     }
+    ]
+   },
+   "region": "guyana",
+   "release": "data-2026-12-21-r50877034383",
+   "sequenceNumber": 125124,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-21T19:00:00Z"
+  }
+ ],
+ "day": "20261221",
+ "epoch": "76ea3bcc48e0ada7",
+ "region": "guyana",
+ "schema": 1
+}
