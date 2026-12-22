@@ -3130,7 +3130,184 @@
           ]
         }
       }
+    },
+    "venezuela": {
+      "release": "data-2026-12-22-r51109425168",
+      "timestamp": "2026-12-22T16:00:00Z",
+      "sequenceNumber": 125145,
+      "pipeline_version": "hxb5-route8-ovl2-areas3-search2-r2",
+      "tolerance_m": 1,
+      "code_sha": "99bfe987a181e95161751c74a7b1d274db9a9bac",
+      "built": "2026-12-22T16:30:10Z",
+      "formats": {
+        "hxb": 5,
+        "route": 8,
+        "route_mode": "a (exact .osmc-array weights, HXB references)",
+        "areas": 3,
+        "search": 2,
+        "overlay": 2
+      },
+      "files": {
+        "hxb": {
+          "name": "venezuela.1m.hxb",
+          "size": 34626407,
+          "sha256": "4adae3b80f13d61ca869cf76ed0acc64f245a75d8980ca620f85de717a752a13",
+          "logical_sha256": "403c0ba89301bbb7f0095fa93cfc35d171bdb93bd0c8dbca34e96a2fedaebe65",
+          "patches": []
+        },
+        "route": {
+          "name": "venezuela.route",
+          "size": 15575280,
+          "sha256": "2b2bda6bc57b594e9f69c832e9e62c753affb531b6195cba5d4b07b213a24b52"
+        },
+        "areas": {
+          "name": "venezuela.areas",
+          "size": 280536,
+          "sha256": "78cd994a8f8f62f2fcdc60c24869a9de6cf562e5e03fa6ae71caea0c712005fd"
+        },
+        "search": {
+          "name": "venezuela.search",
+          "size": 10259588,
+          "sha256": "14ce4de01eb28cf92725abb4d252e942e03c8f0956b3ad0cc2b7bedc9112953b"
+        }
+      },
+      "manifest_url": "https://github.com/Addemin94/rust-maps-data-south-america/releases/download/data-2026-12-22-r51109425168/venezuela.manifest.json",
+      "bundle": {
+        "name": "venezuela.tar.zst",
+        "url": "https://github.com/Addemin94/rust-maps-data-south-america/releases/download/data-2026-12-22-r51109425168/venezuela.tar.zst",
+        "size": 48073893,
+        "sha256": "a8bbf1356a95a4631a18a5a86f86c482c2b568a73d6ed7163a676f42150429de",
+        "members": [
+          {
+            "name": "venezuela.1m.hxb",
+            "size": 34626407,
+            "sha256": "4adae3b80f13d61ca869cf76ed0acc64f245a75d8980ca620f85de717a752a13"
+          },
+          {
+            "name": "venezuela.route",
+            "size": 15575280,
+            "sha256": "2b2bda6bc57b594e9f69c832e9e62c753affb531b6195cba5d4b07b213a24b52"
+          },
+          {
+            "name": "venezuela.areas",
+            "size": 280536,
+            "sha256": "78cd994a8f8f62f2fcdc60c24869a9de6cf562e5e03fa6ae71caea0c712005fd"
+          },
+          {
+            "name": "venezuela.search",
+            "size": 10259588,
+            "sha256": "14ce4de01eb28cf92725abb4d252e942e03c8f0956b3ad0cc2b7bedc9112953b"
+          },
+          {
+            "name": "venezuela.coverage.geojson",
+            "size": 10175,
+            "sha256": "fb61b694320a523778fbe9e71eff864f2b7ccaef77e4b3264a183397de10a579"
+          }
+        ]
+      },
+      "binaries": {
+        "tag": "bin-0.1.0-99bfe98",
+        "version": "0.1.0-99bfe98",
+        "commit": "99bfe987a181e95161751c74a7b1d274db9a9bac"
+      },
+      "source": {
+        "name": "openstreetmap.fr-parent",
+        "url": "https://download.openstreetmap.fr/extracts/south-america-latest.osm.pbf",
+        "sha256": "84af81ce7b1469d9d05071747bf9a4f261ad07e7802c38f2d57675af07acddef",
+        "size": 147703588,
+        "timestamp": "2026-12-22T16:00:00Z"
+      },
+      "coverage": {
+        "name": "venezuela.coverage.geojson",
+        "url": "https://github.com/Addemin94/rust-maps-data-south-america/releases/download/data-2026-12-22-r51109425168/venezuela.coverage.geojson",
+        "size": 10175,
+        "sha256": "fb61b694320a523778fbe9e71eff864f2b7ccaef77e4b3264a183397de10a579",
+        "bbox": [
+          -73.39,
+          0.61,
+          -59.515,
+          15.961
+        ],
+        "source": "openstreetmap.fr-parent"
+      },
+      "head": {
+        "build": "20261222T1600Z",
+        "release": "data-2026-12-22-r51109425168",
+        "full": true,
+        "level": 1,
+        "timestamp": "2026-12-22T16:00:00Z",
+        "sequenceNumber": 125145,
+        "built": "2026-12-22T16:30:10Z",
+        "stream": "https://planet.openstreetmap.org/replication/hour",
+        "epoch": "b47287e53473f365",
+        "epoch_started": "2026-12-22T16:30:10Z",
+        "files": {
+          "hxb": {
+            "name": "venezuela.1m.hxb",
+            "size": 34626407,
+            "sha256": "4adae3b80f13d61ca869cf76ed0acc64f245a75d8980ca620f85de717a752a13",
+            "logical_sha256": "403c0ba89301bbb7f0095fa93cfc35d171bdb93bd0c8dbca34e96a2fedaebe65",
+            "patches": []
+          },
+          "route": {
+            "name": "venezuela.route",
+            "size": 15575280,
+            "sha256": "2b2bda6bc57b594e9f69c832e9e62c753affb531b6195cba5d4b07b213a24b52",
+            "patches": []
+          },
+          "areas": {
+            "name": "venezuela.areas",
+            "size": 280536,
+            "sha256": "78cd994a8f8f62f2fcdc60c24869a9de6cf562e5e03fa6ae71caea0c712005fd",
+            "patches": []
+          },
+          "search": {
+            "name": "venezuela.search",
+            "size": 10259588,
+            "sha256": "14ce4de01eb28cf92725abb4d252e942e03c8f0956b3ad0cc2b7bedc9112953b",
+            "patches": []
+          }
+        },
+        "graph": {
+          "path": "graph/venezuela/b47287e53473f365",
+          "days": [
+            "20261222"
+          ]
+        },
+        "bundle": {
+          "name": "venezuela.tar.zst",
+          "size": 48073893,
+          "sha256": "a8bbf1356a95a4631a18a5a86f86c482c2b568a73d6ed7163a676f42150429de",
+          "members": [
+            {
+              "name": "venezuela.1m.hxb",
+              "size": 34626407,
+              "sha256": "4adae3b80f13d61ca869cf76ed0acc64f245a75d8980ca620f85de717a752a13"
+            },
+            {
+              "name": "venezuela.route",
+              "size": 15575280,
+              "sha256": "2b2bda6bc57b594e9f69c832e9e62c753affb531b6195cba5d4b07b213a24b52"
+            },
+            {
+              "name": "venezuela.areas",
+              "size": 280536,
+              "sha256": "78cd994a8f8f62f2fcdc60c24869a9de6cf562e5e03fa6ae71caea0c712005fd"
+            },
+            {
+              "name": "venezuela.search",
+              "size": 10259588,
+              "sha256": "14ce4de01eb28cf92725abb4d252e942e03c8f0956b3ad0cc2b7bedc9112953b"
+            },
+            {
+              "name": "venezuela.coverage.geojson",
+              "size": 10175,
+              "sha256": "fb61b694320a523778fbe9e71eff864f2b7ccaef77e4b3264a183397de10a579"
+            }
+          ]
+        }
+      }
     }
   },
-  "updated": "2026-12-22T16:19:29Z"
+  "updated": "2026-12-22T16:31:31Z"
 }
