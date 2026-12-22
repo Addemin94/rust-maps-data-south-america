@@ -1,0 +1,77 @@
+{
+ "builds": [
+  {
+   "build": "20261222T1600Z",
+   "built": "2026-12-22T16:30:10Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "venezuela.1m.hxb",
+      "sha256": "4adae3b80f13d61ca869cf76ed0acc64f245a75d8980ca620f85de717a752a13",
+      "size": 34626407
+     },
+     {
+      "name": "venezuela.route",
+      "sha256": "2b2bda6bc57b594e9f69c832e9e62c753affb531b6195cba5d4b07b213a24b52",
+      "size": 15575280
+     },
+     {
+      "name": "venezuela.areas",
+      "sha256": "78cd994a8f8f62f2fcdc60c24869a9de6cf562e5e03fa6ae71caea0c712005fd",
+      "size": 280536
+     },
+     {
+      "name": "venezuela.search",
+      "sha256": "14ce4de01eb28cf92725abb4d252e942e03c8f0956b3ad0cc2b7bedc9112953b",
+      "size": 10259588
+     },
+     {
+      "name": "venezuela.coverage.geojson",
+      "sha256": "fb61b694320a523778fbe9e71eff864f2b7ccaef77e4b3264a183397de10a579",
+      "size": 10175
+     }
+    ],
+    "name": "venezuela.tar.zst",
+    "sha256": "a8bbf1356a95a4631a18a5a86f86c482c2b568a73d6ed7163a676f42150429de",
+    "size": 48073893
+   },
+   "epoch": "b47287e53473f365",
+   "epoch_started": "2026-12-22T16:30:10Z",
+   "files": {
+    "areas": {
+     "name": "venezuela.areas",
+     "sha256": "78cd994a8f8f62f2fcdc60c24869a9de6cf562e5e03fa6ae71caea0c712005fd",
+     "size": 280536
+    },
+    "hxb": {
+     "logical_sha256": "403c0ba89301bbb7f0095fa93cfc35d171bdb93bd0c8dbca34e96a2fedaebe65",
+     "name": "venezuela.1m.hxb",
+     "sha256": "4adae3b80f13d61ca869cf76ed0acc64f245a75d8980ca620f85de717a752a13",
+     "size": 34626407
+    },
+    "route": {
+     "name": "venezuela.route",
+     "sha256": "2b2bda6bc57b594e9f69c832e9e62c753affb531b6195cba5d4b07b213a24b52",
+     "size": 15575280
+    },
+    "search": {
+     "name": "venezuela.search",
+     "sha256": "14ce4de01eb28cf92725abb4d252e942e03c8f0956b3ad0cc2b7bedc9112953b",
+     "size": 10259588
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "venezuela",
+   "release": "data-2026-12-22-r51109425168",
+   "sequenceNumber": 125145,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-22T16:00:00Z"
+  }
+ ],
+ "day": "20261222",
+ "epoch": "b47287e53473f365",
+ "region": "venezuela",
+ "schema": 1
+}
