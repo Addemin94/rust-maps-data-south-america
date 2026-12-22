@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261222T1500Z",
+   "built": "2026-12-22T16:05:31Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "ecuador.1m.hxb",
+      "sha256": "dc40eda7e61e520817d8e621207112c0a085f59cac369d1492be23c52240bf1d",
+      "size": 34113714
+     },
+     {
+      "name": "ecuador.route",
+      "sha256": "5149f94dd566b348aef7c3f99cc5755e84f6fc1e8260c9d558e85e996a62940d",
+      "size": 16314280
+     },
+     {
+      "name": "ecuador.areas",
+      "sha256": "554b7fc25af1d2a4133b8c82ad5bdff90ca5a7966d89fcb9db8471da25e47539",
+      "size": 108215
+     },
+     {
+      "name": "ecuador.search",
+      "sha256": "35dd6f01cdc5e0e13501c7d5b1bb9c0502c93b0c0c74772f691f64208e65751e",
+      "size": 14352678
+     },
+     {
+      "name": "ecuador.coverage.geojson",
+      "sha256": "7e5566e9fc643e42d8bbb69f556fe477cc32f6f5059ca535091042d954178b83",
+      "size": 49161
+     }
+    ],
+    "name": "ecuador.tar.zst",
+    "sha256": "1d1dd3ae77c03ac9c6e67df356be99abdccc9039437f0d3238199635fc3a4109",
+    "size": 51083717
+   },
+   "epoch": "a936021489e8598a",
+   "epoch_started": "2026-12-18T12:15:34Z",
+   "files": {
+    "areas": {
+     "name": "ecuador.areas",
+     "sha256": "554b7fc25af1d2a4133b8c82ad5bdff90ca5a7966d89fcb9db8471da25e47539",
+     "size": 108215
+    },
+    "hxb": {
+     "logical_sha256": "73cbf0a7ffb4aba4276f85e740b86a811c4ad551557ef301c0b971af6c4b9431",
+     "name": "ecuador.1m.hxb",
+     "sha256": "dc40eda7e61e520817d8e621207112c0a085f59cac369d1492be23c52240bf1d",
+     "size": 34113714
+    },
+    "route": {
+     "name": "ecuador.route",
+     "sha256": "5149f94dd566b348aef7c3f99cc5755e84f6fc1e8260c9d558e85e996a62940d",
+     "size": 16314280
+    },
+    "search": {
+     "name": "ecuador.search",
+     "sha256": "35dd6f01cdc5e0e13501c7d5b1bb9c0502c93b0c0c74772f691f64208e65751e",
+     "size": 14352678
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "179b5bc8638313d62b9afb1d5db883338fabf826dd4a810a7482baab4c20b552",
+      "from": "20261221T1900Z",
+      "name": "ecuador.areas.from-179b5bc86383.patch",
+      "sha256": "26580eb0e9ad298cb42e74b411f9ef28692a627b723b3863a72bc1ba6bf7a99e",
+      "size": 951
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "a28e09709f7bf2fdc1abc05b5e6b53918957a7b1b98497a65c402a615191f976",
+      "from": "20261221T1900Z",
+      "name": "ecuador.1m.from-a28e09709f7b.patch",
+      "sha256": "9537c25feb74ded77ccf07d6056b22a76820fb4ff1186dc4f22c00c3420d31de",
+      "size": 274332
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "234950b9b83b83b90c9af1a30ddea477c1a65c9098d0bdb32540524e41687263",
+      "from": "20261221T1900Z",
+      "name": "ecuador.route.from-234950b9b83b.patch",
+      "sha256": "2f3a93bd409d2e5fc1f21d6fc78f4334454d9c5992708611c9af362bcc3b7e1e",
+      "size": 27245
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "eafe01c56a6ea9b0ef6998311c001cff4094029b9b339bfe3b8e6e38124772fc",
+      "from": "20261221T1900Z",
+      "name": "ecuador.search.from-eafe01c56a6e.patch",
+      "sha256": "163c5b36891a73855daa05725cdee3a1e7995343c79da58b7c7bb04cae9b375e",
+      "size": 1262
+     }
+    ]
+   },
+   "region": "ecuador",
+   "release": "data-2026-12-22-r51102340260",
+   "sequenceNumber": 125144,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-22T15:00:00Z"
+  }
+ ],
+ "day": "20261222",
+ "epoch": "a936021489e8598a",
+ "region": "ecuador",
+ "schema": 1
+}
