@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261224T1600Z",
+   "built": "2026-12-24T16:43:41Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "paraguay.1m.hxb",
+      "sha256": "458ca283fe86495777a622bc0b02962c443c2b0346369da741410be263b546d7",
+      "size": 32792103
+     },
+     {
+      "name": "paraguay.route",
+      "sha256": "57338d377db4a72af82ee5f9aa3ccb648220337a241ea5bebf5c176518094ec4",
+      "size": 8714968
+     },
+     {
+      "name": "paraguay.areas",
+      "sha256": "24c4d28df252f3d3900e34a21aa70a1da17063108a053bcf07deebd9b168193a",
+      "size": 72077
+     },
+     {
+      "name": "paraguay.search",
+      "sha256": "bf878f496955538ae697fa6b7b9a0e5d9a59f76e8ac9f277c08b47396be2b1ea",
+      "size": 4292006
+     },
+     {
+      "name": "paraguay.coverage.geojson",
+      "sha256": "d2e11ff925cad89e6bafefb2862a656968aacfb64990b4e2a63b8892bd5d80c5",
+      "size": 16673
+     }
+    ],
+    "name": "paraguay.tar.zst",
+    "sha256": "4eedd38cdc01b7ec30113642ca4b2db89c6b10d4d8461c0e21a758f673e3b598",
+    "size": 40979509
+   },
+   "epoch": "6345428ab46d2fd6",
+   "epoch_started": "2026-12-18T12:44:08Z",
+   "files": {
+    "areas": {
+     "name": "paraguay.areas",
+     "sha256": "24c4d28df252f3d3900e34a21aa70a1da17063108a053bcf07deebd9b168193a",
+     "size": 72077
+    },
+    "hxb": {
+     "logical_sha256": "dba471d3b51154dcf81acc5d6ee31761fa28fbd12bb1dc66c109528b01cd8f9a",
+     "name": "paraguay.1m.hxb",
+     "sha256": "458ca283fe86495777a622bc0b02962c443c2b0346369da741410be263b546d7",
+     "size": 32792103
+    },
+    "route": {
+     "name": "paraguay.route",
+     "sha256": "57338d377db4a72af82ee5f9aa3ccb648220337a241ea5bebf5c176518094ec4",
+     "size": 8714968
+    },
+    "search": {
+     "name": "paraguay.search",
+     "sha256": "bf878f496955538ae697fa6b7b9a0e5d9a59f76e8ac9f277c08b47396be2b1ea",
+     "size": 4292006
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "f1951a14c375ab2da175ff798050c60f6615b500a6b67b64afd085cdb73a35e1",
+      "from": "20261223T1600Z",
+      "name": "paraguay.areas.from-f1951a14c375.patch",
+      "sha256": "976877177260df5fcec5e79d46a0d6612032a71768a37a42e471c4deb838f69e",
+      "size": 167
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "cd71131942929f08b40cc244ba2b370ab0f8a76e11e62b0461a9a41283f465bf",
+      "from": "20261223T1600Z",
+      "name": "paraguay.1m.from-cd7113194292.patch",
+      "sha256": "df338176001588c177b1d8b374f24bc71dd18f1a12ab5e6f2651018cf6e810e5",
+      "size": 392299
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "7e767908846979d9790b137246f0f9e7981f7bed2e2df6ba47ca535530c02cdd",
+      "from": "20261223T1600Z",
+      "name": "paraguay.route.from-7e7679088469.patch",
+      "sha256": "3c027c75527f90d4059ae139a65f5671cc7b8dbc6c03c537c1dc48ea92f036d2",
+      "size": 14421
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "4535bbe02c4fd1b557bcebb563e7a17c7d6faaaf38a4673ca5d31215c799f3dc",
+      "from": "20261223T1600Z",
+      "name": "paraguay.search.from-4535bbe02c4f.patch",
+      "sha256": "0f013fc40395c19bc19baf714a4d347510d989f9a57b9fd28543b280d4ca9aad",
+      "size": 1175
+     }
+    ]
+   },
+   "region": "paraguay",
+   "release": "data-2026-12-24-r51626085228",
+   "sequenceNumber": 125193,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-24T16:00:00Z"
+  }
+ ],
+ "day": "20261224",
+ "epoch": "6345428ab46d2fd6",
+ "region": "paraguay",
+ "schema": 1
+}
