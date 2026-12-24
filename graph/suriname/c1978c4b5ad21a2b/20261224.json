@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261224T1600Z",
+   "built": "2026-12-24T16:45:22Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "suriname.1m.hxb",
+      "sha256": "02a4635653e6b7ff6a98927b43d8bff3695848550024595006912b53a4f81d31",
+      "size": 6043042
+     },
+     {
+      "name": "suriname.route",
+      "sha256": "8f558b6c29cf75054eda8463c0048fc1967b4b7a94354113280621465e7678c2",
+      "size": 826928
+     },
+     {
+      "name": "suriname.areas",
+      "sha256": "cae2454fc740483aec0b6de972f8e618a616527ce56c28856300ae2b588ed72b",
+      "size": 7406
+     },
+     {
+      "name": "suriname.search",
+      "sha256": "f0743ba893565f9927a2cf6289049ba11ae866f5e4d4d26195bfc3604c020818",
+      "size": 1047495
+     },
+     {
+      "name": "suriname.coverage.geojson",
+      "sha256": "22b696f2cb4497f614afed4bc472732ee09c47f9aaa30aec272049cf9d7c562c",
+      "size": 9938
+     }
+    ],
+    "name": "suriname.tar.zst",
+    "sha256": "43850f196572b6da29cf99a71b6aa9defa926580cf765af4e49a91af1a4004f5",
+    "size": 7182771
+   },
+   "epoch": "c1978c4b5ad21a2b",
+   "epoch_started": "2026-12-18T12:47:57Z",
+   "files": {
+    "areas": {
+     "name": "suriname.areas",
+     "sha256": "cae2454fc740483aec0b6de972f8e618a616527ce56c28856300ae2b588ed72b",
+     "size": 7406
+    },
+    "hxb": {
+     "logical_sha256": "3b3c95453f001bd2fe2325fdfd9a9b923438c7ed9aa662bf31d2706482791321",
+     "name": "suriname.1m.hxb",
+     "sha256": "02a4635653e6b7ff6a98927b43d8bff3695848550024595006912b53a4f81d31",
+     "size": 6043042
+    },
+    "route": {
+     "name": "suriname.route",
+     "sha256": "8f558b6c29cf75054eda8463c0048fc1967b4b7a94354113280621465e7678c2",
+     "size": 826928
+    },
+    "search": {
+     "name": "suriname.search",
+     "sha256": "f0743ba893565f9927a2cf6289049ba11ae866f5e4d4d26195bfc3604c020818",
+     "size": 1047495
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "ce14c8e82b2f1609f3198db46767e682fe72146a30aadd105c190f7e84795b82",
+      "from": "20261223T1600Z",
+      "name": "suriname.areas.from-ce14c8e82b2f.patch",
+      "sha256": "36ba80bf90149038bc49374b101997019f7b920d403ac62a517f72cfd1cd3832",
+      "size": 138
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "6aa4d9d48a44952e02e796485b560681a9472bdf652bffd9565dabaf05eda511",
+      "from": "20261223T1600Z",
+      "name": "suriname.1m.from-6aa4d9d48a44.patch",
+      "sha256": "64bc46e0b57e312459dedd4cb6fc8c781d2f28b4894e4b4dd311a19e79d351a3",
+      "size": 24180
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "4cc8d4cec52c11751120546702031a2c607d6113e9165c5699a70040b885a1b4",
+      "from": "20261223T1600Z",
+      "name": "suriname.route.from-4cc8d4cec52c.patch",
+      "sha256": "f19bc6bd2928ef576776e35018021b2c882fd1fc232390c066a9115b94403fc9",
+      "size": 2212
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "d823164046aae22ed9de31b1a7d96db727b1e11392924ef8a14c1270f280dcd8",
+      "from": "20261223T1600Z",
+      "name": "suriname.search.from-d823164046aa.patch",
+      "sha256": "0b913562e6c5dd025356d923d952e905b6f4e62038f2af77601df172f97cab88",
+      "size": 689
+     }
+    ]
+   },
+   "region": "suriname",
+   "release": "data-2026-12-24-r51626085228",
+   "sequenceNumber": 125193,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-24T16:00:00Z"
+  }
+ ],
+ "day": "20261224",
+ "epoch": "c1978c4b5ad21a2b",
+ "region": "suriname",
+ "schema": 1
+}
