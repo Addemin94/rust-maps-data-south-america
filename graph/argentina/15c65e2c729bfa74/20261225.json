@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261225T1600Z",
+   "built": "2026-12-25T16:43:22Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "argentina.1m.hxb",
+      "sha256": "90b2460aaa54c4adce5a56372e6f6368a6535a34b53f111d3a27438b4a7d48f5",
+      "size": 140314778
+     },
+     {
+      "name": "argentina.route",
+      "sha256": "ada75101b1203a2924c2f69163dac8d7e7b16f1ca51736c025e6a7d49436f4f9",
+      "size": 69480408
+     },
+     {
+      "name": "argentina.areas",
+      "sha256": "c3cc9a030b4cf9cebf095b9521de72b7e0701878bbfe2bfbc3515e66dbc215d2",
+      "size": 934446
+     },
+     {
+      "name": "argentina.search",
+      "sha256": "64374566eeacf31e31debc4f2a3950319240ce4a19789eba9ce96b8f379606c4",
+      "size": 70359514
+     },
+     {
+      "name": "argentina.coverage.geojson",
+      "sha256": "cdbf400c44f0603be2bdfe87382e0fe5ed616abbdaafe3d1d8812d7a0cad3dd9",
+      "size": 18287
+     }
+    ],
+    "name": "argentina.tar.zst",
+    "sha256": "a5c8d1d69749d79e07cca8325dfe823bb3ea2d25bd29548460a7e34a4d3b54cd",
+    "size": 222231856
+   },
+   "epoch": "15c65e2c729bfa74",
+   "epoch_started": "2026-12-18T12:23:38Z",
+   "files": {
+    "areas": {
+     "name": "argentina.areas",
+     "sha256": "c3cc9a030b4cf9cebf095b9521de72b7e0701878bbfe2bfbc3515e66dbc215d2",
+     "size": 934446
+    },
+    "hxb": {
+     "logical_sha256": "9ca1da3145e1f46398bcd5b8ad89fa44ef90bb542cf13a6ba47a3b8901aaedc4",
+     "name": "argentina.1m.hxb",
+     "sha256": "90b2460aaa54c4adce5a56372e6f6368a6535a34b53f111d3a27438b4a7d48f5",
+     "size": 140314778
+    },
+    "route": {
+     "name": "argentina.route",
+     "sha256": "ada75101b1203a2924c2f69163dac8d7e7b16f1ca51736c025e6a7d49436f4f9",
+     "size": 69480408
+    },
+    "search": {
+     "name": "argentina.search",
+     "sha256": "64374566eeacf31e31debc4f2a3950319240ce4a19789eba9ce96b8f379606c4",
+     "size": 70359514
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "2d04e82c924bb0b79b738089d9e3741957a79c7aadda4f5c9c508669be916aa1",
+      "from": "20261224T1600Z",
+      "name": "argentina.areas.from-2d04e82c924b.patch",
+      "sha256": "bd713bf48d2b354f344c529ca2cda4ae6c0c88c814b5d4fb43b1a792935590b2",
+      "size": 23411
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "c057e135a81f711932bbe9dd90fe7cdd40479973379b1fea9fe0b120d7fdd680",
+      "from": "20261224T1600Z",
+      "name": "argentina.1m.from-c057e135a81f.patch",
+      "sha256": "383d94ccbf9537c4d01d11159fec69d4290e38ea2376aa92f27d916ba0f3fca6",
+      "size": 3226417
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "c1814992a8a4ea873dbef7b024c18f488a700a86ae576d46083fa631d3d3ae2e",
+      "from": "20261224T1600Z",
+      "name": "argentina.route.from-c1814992a8a4.patch",
+      "sha256": "943f165c12e0760e5ebffdcdbfe9ab2d17cfa1d99a635d915fdb42aaeb8b9cfa",
+      "size": 175492
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "20939765f948a1300e0e1c6ff26557c19444f259c5bbc78bedb7a5492292d988",
+      "from": "20261224T1600Z",
+      "name": "argentina.search.from-20939765f948.patch",
+      "sha256": "64b02d531601d68fb2244a02bf201fb59947f6c90f190ed0fbfa83331156a8a7",
+      "size": 8036
+     }
+    ]
+   },
+   "region": "argentina",
+   "release": "data-2026-12-25-r51815955265",
+   "sequenceNumber": 125217,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-25T16:00:00Z"
+  }
+ ],
+ "day": "20261225",
+ "epoch": "15c65e2c729bfa74",
+ "region": "argentina",
+ "schema": 1
+}
