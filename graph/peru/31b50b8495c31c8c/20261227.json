@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261227T1600Z",
+   "built": "2026-12-27T16:46:29Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "peru.1m.hxb",
+      "sha256": "d3ebe7fb3dc2e98b3139dc835a631327b9d284e6e5ae6a0267cc9394ef1c16b1",
+      "size": 71100695
+     },
+     {
+      "name": "peru.route",
+      "sha256": "406197b55b700a6a31a3bfc7e03240f9791d441f228a99fe928de9b57b076108",
+      "size": 31640504
+     },
+     {
+      "name": "peru.areas",
+      "sha256": "1fe7b4d62d90d4e511d0e6f5dfe84bd674e11dd4c2f6a2643a862c3b74bf6b75",
+      "size": 137305
+     },
+     {
+      "name": "peru.search",
+      "sha256": "134095dc316d52dc03ac2b2957aae6dc5e8cd074ccfb2e1c7afe2f539ac34487",
+      "size": 26499944
+     },
+     {
+      "name": "peru.coverage.geojson",
+      "sha256": "8608f069030fcdf1887e988a05f5673891febf41ee87b6989d1cb2d74cd60ed7",
+      "size": 50393
+     }
+    ],
+    "name": "peru.tar.zst",
+    "sha256": "5c4aed22ea522ac93b1702567a0983c65d8b6d7ae9b43ed022c51bd836e708e2",
+    "size": 104064129
+   },
+   "epoch": "31b50b8495c31c8c",
+   "epoch_started": "2026-12-18T12:13:10Z",
+   "files": {
+    "areas": {
+     "name": "peru.areas",
+     "sha256": "1fe7b4d62d90d4e511d0e6f5dfe84bd674e11dd4c2f6a2643a862c3b74bf6b75",
+     "size": 137305
+    },
+    "hxb": {
+     "logical_sha256": "bed07beff0a5a96b008227fc74ed226d0eee80c4faf20d45ba54387d2903319b",
+     "name": "peru.1m.hxb",
+     "sha256": "d3ebe7fb3dc2e98b3139dc835a631327b9d284e6e5ae6a0267cc9394ef1c16b1",
+     "size": 71100695
+    },
+    "route": {
+     "name": "peru.route",
+     "sha256": "406197b55b700a6a31a3bfc7e03240f9791d441f228a99fe928de9b57b076108",
+     "size": 31640504
+    },
+    "search": {
+     "name": "peru.search",
+     "sha256": "134095dc316d52dc03ac2b2957aae6dc5e8cd074ccfb2e1c7afe2f539ac34487",
+     "size": 26499944
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "8796cf129e27326c40485c3678525291cd001199beb891989f9e437269822747",
+      "from": "20261226T1500Z",
+      "name": "peru.areas.from-8796cf129e27.patch",
+      "sha256": "e1f2dbeda807500e1117f14d85fbd1c6006348ebc5234f2bc76b06958baa200c",
+      "size": 313
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "298cd30da7073221686adaa404af4877bef2808c5123c71c5a4171a460845180",
+      "from": "20261226T1500Z",
+      "name": "peru.1m.from-298cd30da707.patch",
+      "sha256": "b434b7becb9b9d57e94a6f210795a367a5c864c52fbf52809b2211d6595662f6",
+      "size": 1737864
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "6e7cde0dce866e54fa4b8b163f5b44b134a6e9455fb637327f58fe19f696cc53",
+      "from": "20261226T1500Z",
+      "name": "peru.route.from-6e7cde0dce86.patch",
+      "sha256": "cd088aec0103ab8d7e1bffd8633433ceac20b0e06959aecc99df411772e1b257",
+      "size": 55637
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "b07689105fd9364ecd3c0bfc8e12022576330135e8ad1035a58b0187d36c5920",
+      "from": "20261226T1500Z",
+      "name": "peru.search.from-b07689105fd9.patch",
+      "sha256": "ec7f533fa69665322dbd43579a6f77260b7e532b60b2c0333b32e1b8bf30303b",
+      "size": 3560
+     }
+    ]
+   },
+   "region": "peru",
+   "release": "data-2026-12-27-r52139204814",
+   "sequenceNumber": 125265,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-27T16:00:00Z"
+  }
+ ],
+ "day": "20261227",
+ "epoch": "31b50b8495c31c8c",
+ "region": "peru",
+ "schema": 1
+}
