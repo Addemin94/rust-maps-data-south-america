@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261229T1800Z",
+   "built": "2026-12-29T18:16:46Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "uruguay.1m.hxb",
+      "sha256": "023a33c1a13002096c7060439899c710d915d3a99855891c5600fce39909a84a",
+      "size": 20209877
+     },
+     {
+      "name": "uruguay.route",
+      "sha256": "77f107a516512479a214bff64d2a978ee307c2cc35234c758457126ebee149bb",
+      "size": 4229880
+     },
+     {
+      "name": "uruguay.areas",
+      "sha256": "fa465f3b83208a7df3432765c2404646014ce9dae9289355b41fded4faf235a0",
+      "size": 36618
+     },
+     {
+      "name": "uruguay.search",
+      "sha256": "ec4d589bbdd87c07d1953687280292d4a23ff1f961e3a0b1566c936e4ea9bc24",
+      "size": 13405641
+     },
+     {
+      "name": "uruguay.coverage.geojson",
+      "sha256": "022f6a0fed3e932c47cd0dcc48ea1ec18c29110d1465f6d0466f9f5eb5345746",
+      "size": 52227
+     }
+    ],
+    "name": "uruguay.tar.zst",
+    "sha256": "376c4798a2b06c017c26dfbd3b0f8ca75f2970f0f217eedeb94743a7f326badd",
+    "size": 31259681
+   },
+   "epoch": "30571645aa92e2d5",
+   "epoch_started": "2026-12-18T12:16:44Z",
+   "files": {
+    "areas": {
+     "name": "uruguay.areas",
+     "sha256": "fa465f3b83208a7df3432765c2404646014ce9dae9289355b41fded4faf235a0",
+     "size": 36618
+    },
+    "hxb": {
+     "logical_sha256": "3e4d6bd083f23248e5a1899c5725212c33b79d324c9ad9119a170045082f08c5",
+     "name": "uruguay.1m.hxb",
+     "sha256": "023a33c1a13002096c7060439899c710d915d3a99855891c5600fce39909a84a",
+     "size": 20209877
+    },
+    "route": {
+     "name": "uruguay.route",
+     "sha256": "77f107a516512479a214bff64d2a978ee307c2cc35234c758457126ebee149bb",
+     "size": 4229880
+    },
+    "search": {
+     "name": "uruguay.search",
+     "sha256": "ec4d589bbdd87c07d1953687280292d4a23ff1f961e3a0b1566c936e4ea9bc24",
+     "size": 13405641
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "98697d75f845274025612e67b71cfa68cf62357b493da3a9bb67d09f847a810e",
+      "from": "20261228T1900Z",
+      "name": "uruguay.areas.from-98697d75f845.patch",
+      "sha256": "e9ebae6f24c78bce8ca5b821b00486347cee1663fc2fbed78f5c0ccc845f661e",
+      "size": 272
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "807393c1c793c3ebf6469c48d8735ac8fed38d05d14ade0a03eeab1fce97dfa6",
+      "from": "20261228T1900Z",
+      "name": "uruguay.1m.from-807393c1c793.patch",
+      "sha256": "284f9f8acfc51c3e62e2d708729a4dea2644467856c86948aa0b73b6c3789124",
+      "size": 1382917
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "84f091edc7849c1fde5e3d9a8d35ccfe6e266f3cfb29c4af2c29abce86ba60a7",
+      "from": "20261228T1900Z",
+      "name": "uruguay.route.from-84f091edc784.patch",
+      "sha256": "0354341d639ced551a948213b26ba1db91cb602528df471c6553d68ccc5e3428",
+      "size": 22767
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "d2e8f5dd7e89c8bddc324b4e6000be18837a85d5422012170d343bca18389d7e",
+      "from": "20261228T1900Z",
+      "name": "uruguay.search.from-d2e8f5dd7e89.patch",
+      "sha256": "2801595bc228b01c33c3c4539417568419398d53179ec557c1829766ca5eaae5",
+      "size": 2010
+     }
+    ]
+   },
+   "region": "uruguay",
+   "release": "data-2026-12-29-r52582096719",
+   "sequenceNumber": 125315,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-29T18:00:00Z"
+  }
+ ],
+ "day": "20261229",
+ "epoch": "30571645aa92e2d5",
+ "region": "uruguay",
+ "schema": 1
+}
