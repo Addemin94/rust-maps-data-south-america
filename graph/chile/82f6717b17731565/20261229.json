@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261229T1800Z",
+   "built": "2026-12-29T18:10:56Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "chile.1m.hxb",
+      "sha256": "936f9485fc4e7715bb7a7ff2f251417a5fcbaafced8a5642fc87783b358ae6b4",
+      "size": 81593427
+     },
+     {
+      "name": "chile.route",
+      "sha256": "cba8a380c50a9f1a573529dc16d8c79d55b99df4aea3c2f943671883b6056e70",
+      "size": 32035032
+     },
+     {
+      "name": "chile.areas",
+      "sha256": "5c655c8e7ce9ba976feca717b8c851cedafdf70d00598ef9e731d39ace62a671",
+      "size": 81375
+     },
+     {
+      "name": "chile.search",
+      "sha256": "a9b4b3c0149fc748989884e9cdc14a60970ffb48fb0ca028e9ad249b2bbd3cc2",
+      "size": 32198815
+     },
+     {
+      "name": "chile.coverage.geojson",
+      "sha256": "cdcb36dec1744bb79b96e5154dc54b454f6263acced970cadacef4c3533b0df5",
+      "size": 5641
+     }
+    ],
+    "name": "chile.tar.zst",
+    "sha256": "3325dcb108f86c576c10df15537626746b2657b20bbce43c37728a09de0eb7c7",
+    "size": 118735176
+   },
+   "epoch": "82f6717b17731565",
+   "epoch_started": "2026-12-18T12:29:20Z",
+   "files": {
+    "areas": {
+     "name": "chile.areas",
+     "sha256": "5c655c8e7ce9ba976feca717b8c851cedafdf70d00598ef9e731d39ace62a671",
+     "size": 81375
+    },
+    "hxb": {
+     "logical_sha256": "3ef9c31545b1b36f684c794113698afa14131f46804fdd9887c1ec830bdf6224",
+     "name": "chile.1m.hxb",
+     "sha256": "936f9485fc4e7715bb7a7ff2f251417a5fcbaafced8a5642fc87783b358ae6b4",
+     "size": 81593427
+    },
+    "route": {
+     "name": "chile.route",
+     "sha256": "cba8a380c50a9f1a573529dc16d8c79d55b99df4aea3c2f943671883b6056e70",
+     "size": 32035032
+    },
+    "search": {
+     "name": "chile.search",
+     "sha256": "a9b4b3c0149fc748989884e9cdc14a60970ffb48fb0ca028e9ad249b2bbd3cc2",
+     "size": 32198815
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "943e44aa71743b86e5ea9559ebfe92a4858f3032d8ca1b4724a979dcd52f12f9",
+      "from": "20261228T1900Z",
+      "name": "chile.areas.from-943e44aa7174.patch",
+      "sha256": "169658540d5d4d69f394c818391e1ebd3c0a4c4c049536f98910c637da2bd547",
+      "size": 224
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "f82e1ae6ffaef84bdf8f47581291bbc440cd1a379f083e949c8ee19c372dc6c5",
+      "from": "20261228T1900Z",
+      "name": "chile.1m.from-f82e1ae6ffae.patch",
+      "sha256": "25d03995e032ca0571dda59aa0296f4c1814b5c8ba37e64bd9a828b26ecdb4a4",
+      "size": 3887809
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "7e5ec8a5e91d7db82228be369d27c73b8e7fe0a0c02bf7f22879d1383d1fbb9c",
+      "from": "20261228T1900Z",
+      "name": "chile.route.from-7e5ec8a5e91d.patch",
+      "sha256": "7f2745f8968119796d826ba734a49b511200f9cbbecfe352a8c2771795d25b40",
+      "size": 196619
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "3de9b49da72a01e965f716a6b25dcd12e27aa459fb60df50e61f7a31cc44ddcd",
+      "from": "20261228T1900Z",
+      "name": "chile.search.from-3de9b49da72a.patch",
+      "sha256": "a6dd5331fe50a12229fb23680e71613bf2172069c7c66c09733815c5cd3114eb",
+      "size": 4390
+     }
+    ]
+   },
+   "region": "chile",
+   "release": "data-2026-12-29-r52582096719",
+   "sequenceNumber": 125315,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-29T18:00:00Z"
+  }
+ ],
+ "day": "20261229",
+ "epoch": "82f6717b17731565",
+ "region": "chile",
+ "schema": 1
+}
