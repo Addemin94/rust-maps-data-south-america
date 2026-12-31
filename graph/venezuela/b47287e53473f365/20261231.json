@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261231T1500Z",
+   "built": "2026-12-31T15:56:37Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "venezuela.1m.hxb",
+      "sha256": "7bcb773ebef76e452269f9a6711749cca6682b999350bb90934fdbfab37cb1be",
+      "size": 34657377
+     },
+     {
+      "name": "venezuela.route",
+      "sha256": "233aebfc0d9179b8db8ed8164879f02a2692d50d2892250194f3833293b163b4",
+      "size": 15583920
+     },
+     {
+      "name": "venezuela.areas",
+      "sha256": "d51f468226a10c045d93b73fbf4ae08991fb54e8ae8c231d1244021d1ef9d23a",
+      "size": 280747
+     },
+     {
+      "name": "venezuela.search",
+      "sha256": "ee3999af363121bd831cda865c8b02c6665e0562e5b23402e17dcde85e12fa9d",
+      "size": 10266477
+     },
+     {
+      "name": "venezuela.coverage.geojson",
+      "sha256": "fb61b694320a523778fbe9e71eff864f2b7ccaef77e4b3264a183397de10a579",
+      "size": 10175
+     }
+    ],
+    "name": "venezuela.tar.zst",
+    "sha256": "93e0629806680595c31d71e8098406a0d07f0ceb2e9aa347dd557b07d397c330",
+    "size": 48112927
+   },
+   "epoch": "b47287e53473f365",
+   "epoch_started": "2026-12-22T16:30:10Z",
+   "files": {
+    "areas": {
+     "name": "venezuela.areas",
+     "sha256": "d51f468226a10c045d93b73fbf4ae08991fb54e8ae8c231d1244021d1ef9d23a",
+     "size": 280747
+    },
+    "hxb": {
+     "logical_sha256": "ad26708e3876a6f1e13db4d27280335ecb7832802d715ca266f3ca677865e2de",
+     "name": "venezuela.1m.hxb",
+     "sha256": "7bcb773ebef76e452269f9a6711749cca6682b999350bb90934fdbfab37cb1be",
+     "size": 34657377
+    },
+    "route": {
+     "name": "venezuela.route",
+     "sha256": "233aebfc0d9179b8db8ed8164879f02a2692d50d2892250194f3833293b163b4",
+     "size": 15583920
+    },
+    "search": {
+     "name": "venezuela.search",
+     "sha256": "ee3999af363121bd831cda865c8b02c6665e0562e5b23402e17dcde85e12fa9d",
+     "size": 10266477
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "2e98481a1c8c7bc0587dbb2b093e16892d06c43a8e13a704ae52d66a9e6e7074",
+      "from": "20261230T1900Z",
+      "name": "venezuela.areas.from-2e98481a1c8c.patch",
+      "sha256": "4430becfcb0c904740b4667ee76a7d966d26e0debf01864eb10592fc177dac2b",
+      "size": 404
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "a19e75a4f9f972e511eca91c6371c41cbb1017aa068b70a76491082d26e15955",
+      "from": "20261230T1900Z",
+      "name": "venezuela.1m.from-a19e75a4f9f9.patch",
+      "sha256": "5af763f225bb9b918a1022ed8a4eb2a4ca17cb99519858fee9e1f1a63cf9665c",
+      "size": 820971
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "c86ed164bbf2393e0c9c1ff00cc3271a9e80ca2b6d003116a8a14adb29a55042",
+      "from": "20261230T1900Z",
+      "name": "venezuela.route.from-c86ed164bbf2.patch",
+      "sha256": "091980b7c840b357991e43f8040b35eedf893162d1f21837022a3642dc637f66",
+      "size": 60481
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "920b1313b517187172c57e5a3b4d887094fcc25611e38cde7e06993d8f965f4b",
+      "from": "20261230T1900Z",
+      "name": "venezuela.search.from-920b1313b517.patch",
+      "sha256": "e4a626976aecd4ccbbe19fadb5fadc53cee5eaad9d2e111961c1f869de610275",
+      "size": 1173
+     }
+    ]
+   },
+   "region": "venezuela",
+   "release": "data-2026-12-31-r52993674127",
+   "sequenceNumber": 125360,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-31T15:00:00Z"
+  }
+ ],
+ "day": "20261231",
+ "epoch": "b47287e53473f365",
+ "region": "venezuela",
+ "schema": 1
+}
