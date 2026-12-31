@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261231T1500Z",
+   "built": "2026-12-31T15:54:39Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "bolivia.1m.hxb",
+      "sha256": "e323c81988cf3bdc780d8dfe26b1a9a0b2f2a58832aceb0f098d30720af3d56a",
+      "size": 46955829
+     },
+     {
+      "name": "bolivia.route",
+      "sha256": "32e0c69bea625a9d54f83f6d318c4b781ef31f7d7ba511e226033e199fdc9e2e",
+      "size": 20206624
+     },
+     {
+      "name": "bolivia.areas",
+      "sha256": "e1cf3ffd272ce74f4e159426044e1240bd97a2fab1fff8a0c8017f73eb72fbed",
+      "size": 57736
+     },
+     {
+      "name": "bolivia.search",
+      "sha256": "3926d3e5eacd74f52bba9e3d94649613e797df8238a05ef37f44cbed8b1abed6",
+      "size": 9090382
+     },
+     {
+      "name": "bolivia.coverage.geojson",
+      "sha256": "93ee6c91c267880dfe365bcd7fbc14704b013a0fb5d507443d50d10d9924ad9e",
+      "size": 51227
+     }
+    ],
+    "name": "bolivia.tar.zst",
+    "sha256": "1cc6fd57439e65aa14b380beb9164caf4fc1eea2e9303f7253f1c215e351ee6f",
+    "size": 63459621
+   },
+   "epoch": "82d8412baf8f665d",
+   "epoch_started": "2026-12-18T12:15:11Z",
+   "files": {
+    "areas": {
+     "name": "bolivia.areas",
+     "sha256": "e1cf3ffd272ce74f4e159426044e1240bd97a2fab1fff8a0c8017f73eb72fbed",
+     "size": 57736
+    },
+    "hxb": {
+     "logical_sha256": "69a5e7e006bb16814faa210e9db21421b34d9dfea13eca0f20c3a7a0547b1585",
+     "name": "bolivia.1m.hxb",
+     "sha256": "e323c81988cf3bdc780d8dfe26b1a9a0b2f2a58832aceb0f098d30720af3d56a",
+     "size": 46955829
+    },
+    "route": {
+     "name": "bolivia.route",
+     "sha256": "32e0c69bea625a9d54f83f6d318c4b781ef31f7d7ba511e226033e199fdc9e2e",
+     "size": 20206624
+    },
+    "search": {
+     "name": "bolivia.search",
+     "sha256": "3926d3e5eacd74f52bba9e3d94649613e797df8238a05ef37f44cbed8b1abed6",
+     "size": 9090382
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "beb09ccd70355b108bee7986d1f526731a2191f5a466282e964f88beee827077",
+      "from": "20261230T1900Z",
+      "name": "bolivia.areas.from-beb09ccd7035.patch",
+      "sha256": "be5b1975491f6d299e34bfbae7953e6dd29cfc30ecd242915c6ba26d907d67a7",
+      "size": 1010
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "996c74e516582c69838715c43fd9627849fa7d50f1d4be30bec6c8013693f984",
+      "from": "20261230T1900Z",
+      "name": "bolivia.1m.from-996c74e51658.patch",
+      "sha256": "ed6a50a63d40e33b30692cd8f0a4eaad23e80a0c883ab8562fef62778e3ba257",
+      "size": 1264204
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "76434e8884ee2c27c938e668e0cab0e8188c46498fc4004cadc27ecaafaf8952",
+      "from": "20261230T1900Z",
+      "name": "bolivia.route.from-76434e8884ee.patch",
+      "sha256": "03dc9552ba8792cd38400ebe064319623f6899bbf6df842b11af792637b64589",
+      "size": 41803
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "77fc67824e38849e39ee5c22afc700930009ef2df2fd0152e7b9517e0f6fb90a",
+      "from": "20261230T1900Z",
+      "name": "bolivia.search.from-77fc67824e38.patch",
+      "sha256": "b75776189fd6340577d1d86cdcb77a98efde89e1aeafeb3469168c8befe4c26f",
+      "size": 1560
+     }
+    ]
+   },
+   "region": "bolivia",
+   "release": "data-2026-12-31-r52993674127",
+   "sequenceNumber": 125360,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-31T15:00:00Z"
+  }
+ ],
+ "day": "20261231",
+ "epoch": "82d8412baf8f665d",
+ "region": "bolivia",
+ "schema": 1
+}
