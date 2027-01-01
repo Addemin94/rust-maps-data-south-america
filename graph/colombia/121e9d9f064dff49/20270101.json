@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20270101T1900Z",
+   "built": "2027-01-01T19:08:16Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "colombia.1m.hxb",
+      "sha256": "2f05d1ea830107a3a809e03b636dc38014c302e3fe933fcdde42b1cd82b01ada",
+      "size": 100575564
+     },
+     {
+      "name": "colombia.route",
+      "sha256": "cea4d5c323b6f5f39d8fde60ab1c72837296f7050eccb90cbcd026b0d34e272b",
+      "size": 43271864
+     },
+     {
+      "name": "colombia.areas",
+      "sha256": "398ff4975a7d8664d66f7984d481a3eabe130d56f5b7b90e77e8aa9891d681a4",
+      "size": 470993
+     },
+     {
+      "name": "colombia.search",
+      "sha256": "98e804b45897f2f293ed7893132d101a1dd89877b49d3af1978015ae148a46a6",
+      "size": 29073530
+     },
+     {
+      "name": "colombia.coverage.geojson",
+      "sha256": "d6761f23b563e122a7b99b59c0430f2b4ca3d4a8bef2b0853dba853a9bb60534",
+      "size": 64465
+     }
+    ],
+    "name": "colombia.tar.zst",
+    "sha256": "8fa48196455fbdfd6cc2ba998f305ab30afc3dfbe313e2f7dae8f8b2cb4d97e0",
+    "size": 142484281
+   },
+   "epoch": "121e9d9f064dff49",
+   "epoch_started": "2026-12-18T12:13:39Z",
+   "files": {
+    "areas": {
+     "name": "colombia.areas",
+     "sha256": "398ff4975a7d8664d66f7984d481a3eabe130d56f5b7b90e77e8aa9891d681a4",
+     "size": 470993
+    },
+    "hxb": {
+     "logical_sha256": "79245d5baeefea1807c78b4623dde0e611059d14a5cc6f5a3fbef1912446b0bc",
+     "name": "colombia.1m.hxb",
+     "sha256": "2f05d1ea830107a3a809e03b636dc38014c302e3fe933fcdde42b1cd82b01ada",
+     "size": 100575564
+    },
+    "route": {
+     "name": "colombia.route",
+     "sha256": "cea4d5c323b6f5f39d8fde60ab1c72837296f7050eccb90cbcd026b0d34e272b",
+     "size": 43271864
+    },
+    "search": {
+     "name": "colombia.search",
+     "sha256": "98e804b45897f2f293ed7893132d101a1dd89877b49d3af1978015ae148a46a6",
+     "size": 29073530
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "29bdbbe1090720a592832abe62bde241da08719ce6a1a27b3f03566f5b544fb9",
+      "from": "20261231T1500Z",
+      "name": "colombia.areas.from-29bdbbe10907.patch",
+      "sha256": "eec99f9236de77c5e9087677131cba2db8aaeaba2d621fc9cb5fe274ccbc136e",
+      "size": 7808
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "8b2127845cd5b3319e0e535a8d84bbdb8a165cf96e94d596b69d02cb3a3a4be0",
+      "from": "20261231T1500Z",
+      "name": "colombia.1m.from-8b2127845cd5.patch",
+      "sha256": "60eeb74f39313f10c1d82b5424003c35eccfc8918cba5405efea10b11186ab54",
+      "size": 2077721
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "62177b21bd0ec6156dd8061a4a979844a946e4c8c3a87ac54fa3e484b310e8d3",
+      "from": "20261231T1500Z",
+      "name": "colombia.route.from-62177b21bd0e.patch",
+      "sha256": "a2a67aeaf12e0b508ca42bbbaeea6ae696d5082e15ff0bb23b34e3a55ae901eb",
+      "size": 1149451
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "837607526c58f4814581a83889e9249a1873671200d79b418c3df1c35d8a387b",
+      "from": "20261231T1500Z",
+      "name": "colombia.search.from-837607526c58.patch",
+      "sha256": "ddd64783f172ce40409adf7591078713b18d3b2f6790913078b044e66d2dc384",
+      "size": 2247
+     }
+    ]
+   },
+   "region": "colombia",
+   "release": "data-2027-01-01-r53185088703",
+   "sequenceNumber": 125388,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2027-01-01T19:00:00Z"
+  }
+ ],
+ "day": "20270101",
+ "epoch": "121e9d9f064dff49",
+ "region": "colombia",
+ "schema": 1
+}
