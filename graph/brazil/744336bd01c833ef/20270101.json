@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20270101T1900Z",
+   "built": "2027-01-01T19:21:37Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "brazil.1m.hxb",
+      "sha256": "cffec03b0ed595ded09d6a902e58311ee41bcd31f1058978ed6f5df1ba339bb8",
+      "size": 583810548
+     },
+     {
+      "name": "brazil.route",
+      "sha256": "11878a18f166d47b912f3ce3c7bdc506d4a20480195bbba2b3dca77db9ae02c1",
+      "size": 269402392
+     },
+     {
+      "name": "brazil.areas",
+      "sha256": "3d406bb2d3618fa74f167bcca97309f444a4c73c54c013e9619e8328fc589fde",
+      "size": 2255693
+     },
+     {
+      "name": "brazil.search",
+      "sha256": "a8420489611e6bfa1cd644e7779382e2fa90bcc151f8a16b3ad20b963f31732f",
+      "size": 216525786
+     },
+     {
+      "name": "brazil.coverage.geojson",
+      "sha256": "93c7df496aba0ecc273a427bc5edc48f3d40a9b62f1d8a68d5ba2b7bc9219a46",
+      "size": 5501
+     }
+    ],
+    "name": "brazil.tar.zst",
+    "sha256": "4818929268c97fab3fb26d5a28e77bacb85b988ea3308d94b44241445b9ccdef",
+    "size": 845194971
+   },
+   "epoch": "744336bd01c833ef",
+   "epoch_started": "2026-12-18T12:33:55Z",
+   "files": {
+    "areas": {
+     "name": "brazil.areas",
+     "sha256": "3d406bb2d3618fa74f167bcca97309f444a4c73c54c013e9619e8328fc589fde",
+     "size": 2255693
+    },
+    "hxb": {
+     "logical_sha256": "7643bdd45aeb41a3dd8d423be11f3360567feca1acb084f768f1530658d1ce75",
+     "name": "brazil.1m.hxb",
+     "sha256": "cffec03b0ed595ded09d6a902e58311ee41bcd31f1058978ed6f5df1ba339bb8",
+     "size": 583810548
+    },
+    "route": {
+     "name": "brazil.route",
+     "sha256": "11878a18f166d47b912f3ce3c7bdc506d4a20480195bbba2b3dca77db9ae02c1",
+     "size": 269402392
+    },
+    "search": {
+     "name": "brazil.search",
+     "sha256": "a8420489611e6bfa1cd644e7779382e2fa90bcc151f8a16b3ad20b963f31732f",
+     "size": 216525786
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "2e6129fbcf544b49eac9981cd8a44ec11abff21e14e1b809a15eadab085219f0",
+      "from": "20261231T1500Z",
+      "name": "brazil.areas.from-2e6129fbcf54.patch",
+      "sha256": "6f56c4c11924e8d009337df9e69cdd058adbb2304b099dde5a5360dd51462a8b",
+      "size": 103578
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "ca6f68ca38ebbd9f7f770270d53761c7023bb316a68905899aabf98f443cd830",
+      "from": "20261231T1500Z",
+      "name": "brazil.1m.from-ca6f68ca38eb.patch",
+      "sha256": "05b1d1d18a41e51f5a19a78d62318a1e96abf33175675c2a98402f369b13f1f3",
+      "size": 8994572
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "ba9e60445a64fc54f75d3d5dfc1995ce02abe33fe406d3db8f864989956b8c3f",
+      "from": "20261231T1500Z",
+      "name": "brazil.route.from-ba9e60445a64.patch",
+      "sha256": "1ba2a60751fbfd54f3e1e616383b095b2ec46b91a27adb76bc558bbefda56268",
+      "size": 1502954
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "ab7b4609431f8f3be6263027ea9f10fc82fa4fa3fece089978b7b8c8a39fb9f9",
+      "from": "20261231T1500Z",
+      "name": "brazil.search.from-ab7b4609431f.patch",
+      "sha256": "13d8ed123f12fd28d6a930da857baf622000547f73f9535bebb1f617b36ef104",
+      "size": 23391
+     }
+    ]
+   },
+   "region": "brazil",
+   "release": "data-2027-01-01-r53185088703",
+   "sequenceNumber": 125388,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2027-01-01T19:00:00Z"
+  }
+ ],
+ "day": "20270101",
+ "epoch": "744336bd01c833ef",
+ "region": "brazil",
+ "schema": 1
+}
